@@ -174,6 +174,8 @@ if __name__ == "__main__":
             temperature = SCORED_TEMPERATURE if run == 0 else TEMPERATURE
             response = ollama.chat(
                 model=args.model,
+                # thinking models use up the short output cap before answering, so turn thinking off
+                think=False,
                 messages=[
                     {"role": "system", "content": SYSTEM_MESSAGE},
                     {"role": "user", "content": prompt},

@@ -74,6 +74,8 @@ with open(out_file, "a", newline="", encoding="utf-8") as f:
     for respondent_id, question, options, real, prompt in tqdm(calls):
         response = ollama.chat(
             model=args.model,
+            # thinking models use up the short output cap before answering, so turn thinking off
+            think=False,
             messages=[
                 {"role": "system", "content": SYSTEM_MESSAGE},
                 {"role": "user", "content": prompt},
