@@ -1,4 +1,4 @@
-# Evaluating AI Digital Twins (DS 435 Capstone)
+# Evaluating AI Digital Twins
 
 ## Setup
 1. `python3 -m venv .venv && source .venv/bin/activate`
