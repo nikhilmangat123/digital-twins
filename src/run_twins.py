@@ -108,93 +108,95 @@ def parse_reply(reply, options):
     return match.group()
 
 
-parser = argparse.ArgumentParser()
-parser.add_argument("--n", type=int, default=None, help="number of respondents (default: all)")
-parser.add_argument("--model", default="llama3.1:8b")
-parser.add_argument("--runs", type=int, default=3, help="runs at temperature 0.7, on top of run 0")
-parser.add_argument("--test", nargs="?", const="", default=None,
-                    help="write to results/test_runs_<model>.csv, or test_runs_<label>_<model>.csv with a label")
-args = parser.parse_args()
+# the guard lets order_check.py import the prompt code without starting a run
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--n", type=int, default=None, help="number of respondents (default: all)")
+    parser.add_argument("--model", default="llama3.1:8b")
+    parser.add_argument("--runs", type=int, default=3, help="runs at temperature 0.7, on top of run 0")
+    parser.add_argument("--test", nargs="?", const="", default=None,
+                        help="write to results/test_runs_<model>.csv, or test_runs_<label>_<model>.csv with a label")
+    args = parser.parse_args()
 
-model_name = args.model.replace(":", "-").replace("/", "-")
-if args.test is None:
-    out_file = f"results/raw_runs_{model_name}.csv"
-elif args.test:
-    out_file = f"results/test_runs_{args.test}_{model_name}.csv"
-else:
-    out_file = f"results/test_runs_{model_name}.csv"
+    model_name = args.model.replace(":", "-").replace("/", "-")
+    if args.test is None:
+        out_file = f"results/raw_runs_{model_name}.csv"
+    elif args.test:
+        out_file = f"results/test_runs_{args.test}_{model_name}.csv"
+    else:
+        out_file = f"results/test_runs_{model_name}.csv"
 
-sample = pd.read_csv(SAMPLE_FILE)
-if args.n:
-    sample = sample.head(args.n)
-questions = pd.read_csv(QUESTIONS_FILE)
+    sample = pd.read_csv(SAMPLE_FILE)
+    if args.n:
+        sample = sample.head(args.n)
+    questions = pd.read_csv(QUESTIONS_FILE)
 
-# value labels for the demographics
-_, meta = pyreadstat.read_dta(DATA_FILE, metadataonly=True)
+    # value labels for the demographics
+    _, meta = pyreadstat.read_dta(DATA_FILE, metadataonly=True)
 
-# real answers come from the raw GSS file, only for saving next to the reply
-gss, _ = pyreadstat.read_dta(DATA_FILE, user_missing=True, usecols=["id"] + list(questions["variable"]))
-real_answers = gss.set_index("id")
+    # real answers come from the raw GSS file, only for saving next to the reply
+    gss, _ = pyreadstat.read_dta(DATA_FILE, user_missing=True, usecols=["id"] + list(questions["variable"]))
+    real_answers = gss.set_index("id")
 
-# calls already saved, so a rerun picks up where it stopped
-done = set()
-if os.path.exists(out_file):
-    saved = pd.read_csv(out_file)
-    done = set(zip(saved["respondent_id"], saved["variable"], saved["run"]))
-    print(f"{len(done)} calls already in {out_file}, skipping those")
+    # calls already saved, so a rerun picks up where it stopped
+    done = set()
+    if os.path.exists(out_file):
+        saved = pd.read_csv(out_file)
+        done = set(zip(saved["respondent_id"], saved["variable"], saved["run"]))
+        print(f"{len(done)} calls already in {out_file}, skipping those")
 
-# make the list of calls, only for questions the person actually answered
-calls = []
-skipped_missing = 0
-for _, person in sample.iterrows():
-    person_text = describe_person(person, meta)
-    for _, question in questions.iterrows():
-        options = parse_options(question["options"])
-        real = real_answers.loc[person["id"], question["variable"]]
-        # missing codes (.d, .i, .r, .z and so on) come in as letters, so skip anything that isn't a number
-        if isinstance(real, str) or pd.isna(real) or int(real) not in [code for code, _ in options]:
-            skipped_missing += 1
-            continue
-        prompt = build_prompt(person_text, question["wording"], options)
-        for run in range(0, args.runs + 1):
-            if (person["id"], question["variable"], run) not in done:
-                calls.append((person["id"], question, options, int(real), run, prompt))
+    # make the list of calls, only for questions the person actually answered
+    calls = []
+    skipped_missing = 0
+    for _, person in sample.iterrows():
+        person_text = describe_person(person, meta)
+        for _, question in questions.iterrows():
+            options = parse_options(question["options"])
+            real = real_answers.loc[person["id"], question["variable"]]
+            # missing codes (.d, .i, .r, .z and so on) come in as letters, so skip anything that isn't a number
+            if isinstance(real, str) or pd.isna(real) or int(real) not in [code for code, _ in options]:
+                skipped_missing += 1
+                continue
+            prompt = build_prompt(person_text, question["wording"], options)
+            for run in range(0, args.runs + 1):
+                if (person["id"], question["variable"], run) not in done:
+                    calls.append((person["id"], question, options, int(real), run, prompt))
 
-print(f"{len(sample)} respondents x {len(questions)} questions, "
-      f"{skipped_missing} pairs skipped (no real answer), {len(calls)} calls to make")
+    print(f"{len(sample)} respondents x {len(questions)} questions, "
+          f"{skipped_missing} pairs skipped (no real answer), {len(calls)} calls to make")
 
-new_file = not os.path.exists(out_file)
-with open(out_file, "a", newline="", encoding="utf-8") as f:
-    writer = csv.DictWriter(f, fieldnames=OUT_COLUMNS)
-    if new_file:
-        writer.writeheader()
-    for respondent_id, question, options, real, run, prompt in tqdm(calls):
-        temperature = SCORED_TEMPERATURE if run == 0 else TEMPERATURE
-        response = ollama.chat(
-            model=args.model,
-            messages=[
-                {"role": "system", "content": SYSTEM_MESSAGE},
-                {"role": "user", "content": prompt},
-            ],
-            options={"temperature": temperature, "num_predict": MAX_TOKENS},
-        )
-        reply = response["message"]["content"]
-        letter = parse_reply(reply, options)
-        writer.writerow({
-            "respondent_id": respondent_id,
-            "variable": question["variable"],
-            "split": question["split"],
-            "run": run,
-            "raw_reply": reply,
-            "parsed_letter": letter if letter else "unparsed",
-            "gss_code": options[ord(letter) - ord("A")][0] if letter else "",
-            "refused": letter is None and is_refusal(reply),
-            "real_code": real,
-            "model": args.model,
-            "temperature": temperature,
-            "timestamp": datetime.now().isoformat(timespec="seconds"),
-        })
-        # save each row right away so nothing is lost if the run stops
-        f.flush()
+    new_file = not os.path.exists(out_file)
+    with open(out_file, "a", newline="", encoding="utf-8") as f:
+        writer = csv.DictWriter(f, fieldnames=OUT_COLUMNS)
+        if new_file:
+            writer.writeheader()
+        for respondent_id, question, options, real, run, prompt in tqdm(calls):
+            temperature = SCORED_TEMPERATURE if run == 0 else TEMPERATURE
+            response = ollama.chat(
+                model=args.model,
+                messages=[
+                    {"role": "system", "content": SYSTEM_MESSAGE},
+                    {"role": "user", "content": prompt},
+                ],
+                options={"temperature": temperature, "num_predict": MAX_TOKENS},
+            )
+            reply = response["message"]["content"]
+            letter = parse_reply(reply, options)
+            writer.writerow({
+                "respondent_id": respondent_id,
+                "variable": question["variable"],
+                "split": question["split"],
+                "run": run,
+                "raw_reply": reply,
+                "parsed_letter": letter if letter else "unparsed",
+                "gss_code": options[ord(letter) - ord("A")][0] if letter else "",
+                "refused": letter is None and is_refusal(reply),
+                "real_code": real,
+                "model": args.model,
+                "temperature": temperature,
+                "timestamp": datetime.now().isoformat(timespec="seconds"),
+            })
+            # save each row right away so nothing is lost if the run stops
+            f.flush()
 
-print(f"Done. Results in {out_file}")
+    print(f"Done. Results in {out_file}")
