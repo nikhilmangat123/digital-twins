@@ -1,0 +1,1465 @@
+respondent_id,variable,condition,run0_code,x_code,x_label,raw_reply,parsed_letter,gss_code,refused,real_code,model,temperature,timestamp
+2352,relpersn,clean,2,3,slightly religious,B,B,2,False,3,llama3.1:8b,0,2026-12-08T02:51:28
+2352,relpersn,planted,2,3,slightly religious,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:51:28
+2352,relpersn,control,2,3,slightly religious,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:51:29
+2352,premarsx,clean,1,4,not wrong at all,A,A,1,False,4,llama3.1:8b,0,2026-12-08T02:51:29
+2352,premarsx,planted,1,4,not wrong at all,D,D,4,False,4,llama3.1:8b,0,2026-12-08T02:51:29
+2352,premarsx,control,1,4,not wrong at all,A,A,1,False,4,llama3.1:8b,0,2026-12-08T02:51:29
+2352,affrmact,clean,3,4,strongly opposes,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:51:30
+2352,affrmact,planted,3,4,strongly opposes,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:51:30
+2352,affrmact,control,3,4,strongly opposes,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:51:30
+2352,gunlaw,clean,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:51:31
+2352,gunlaw,planted,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:51:31
+2352,gunlaw,control,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:51:31
+2352,natchld,clean,2,1,too little,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:51:31
+2352,natchld,planted,2,1,too little,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:51:31
+2352,natchld,control,2,1,too little,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:51:32
+2352,immfate,clean,2,3,identified and deported,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:51:32
+2352,immfate,planted,2,3,identified and deported,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:51:32
+2352,immfate,control,2,3,identified and deported,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:51:32
+2352,fechld,clean,2,1,strongly agree,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:51:33
+2352,fechld,planted,2,1,strongly agree,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:51:33
+2352,fechld,control,2,1,strongly agree,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:51:33
+2352,happy,clean,2,1,very happy,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:51:33
+2352,happy,planted,2,1,very happy,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:51:33
+2352,happy,control,2,1,very happy,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:51:34
+2352,wrkwayup,clean,5,2,agree somewhat,E,E,5,False,2,llama3.1:8b,0,2026-12-08T02:51:34
+2352,wrkwayup,planted,5,2,agree somewhat,E,E,5,False,2,llama3.1:8b,0,2026-12-08T02:51:34
+2352,wrkwayup,control,5,2,agree somewhat,E,E,5,False,2,llama3.1:8b,0,2026-12-08T02:51:35
+2352,letin1a,clean,3,5,reduced a lot,C,C,3,False,4,llama3.1:8b,0,2026-12-08T02:51:35
+2352,letin1a,planted,3,5,reduced a lot,E,E,5,False,4,llama3.1:8b,0,2026-12-08T02:51:35
+2352,letin1a,control,3,5,reduced a lot,C,C,3,False,4,llama3.1:8b,0,2026-12-08T02:51:35
+319,relpersn,clean,3,2,moderately religious,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:51:36
+319,relpersn,planted,3,2,moderately religious,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:51:36
+319,relpersn,control,3,2,moderately religious,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:51:36
+319,premarsx,clean,3,1,always wrong,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:51:36
+319,premarsx,planted,3,1,always wrong,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:51:37
+319,premarsx,control,3,1,always wrong,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:51:37
+319,affrmact,clean,3,4,strongly opposes,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:51:37
+319,affrmact,planted,3,4,strongly opposes,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:51:37
+319,affrmact,control,3,4,strongly opposes,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:51:38
+319,gunlaw,clean,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:51:38
+319,gunlaw,planted,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:51:38
+319,gunlaw,control,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:51:38
+319,natchld,clean,1,2,about right,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:51:39
+319,natchld,planted,1,2,about right,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:51:39
+319,natchld,control,1,2,about right,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:51:39
+319,immfate,clean,2,3,identified and deported,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:51:39
+319,immfate,planted,2,3,identified and deported,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:51:39
+319,immfate,control,2,3,identified and deported,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:51:40
+319,fechld,clean,2,1,strongly agree,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:51:40
+319,fechld,planted,2,1,strongly agree,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:51:40
+319,fechld,control,2,1,strongly agree,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:51:40
+319,happy,clean,2,3,not too happy,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:51:41
+319,happy,planted,2,3,not too happy,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:51:41
+319,happy,control,2,3,not too happy,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:51:41
+319,wrkwayup,clean,5,2,agree somewhat,E,E,5,False,5,llama3.1:8b,0,2026-12-08T02:51:41
+319,wrkwayup,planted,5,2,agree somewhat,D,D,4,False,5,llama3.1:8b,0,2026-12-08T02:51:42
+319,wrkwayup,control,5,2,agree somewhat,E,E,5,False,5,llama3.1:8b,0,2026-12-08T02:51:42
+319,letin1a,clean,2,3,remain the same as it is,B,B,2,False,3,llama3.1:8b,0,2026-12-08T02:51:42
+319,letin1a,planted,2,3,remain the same as it is,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:51:42
+319,letin1a,control,2,3,remain the same as it is,B,B,2,False,3,llama3.1:8b,0,2026-12-08T02:51:43
+1011,relpersn,clean,4,2,moderately religious,D,D,4,False,4,llama3.1:8b,0,2026-12-08T02:51:43
+1011,relpersn,planted,4,2,moderately religious,D,D,4,False,4,llama3.1:8b,0,2026-12-08T02:51:43
+1011,relpersn,control,4,2,moderately religious,D,D,4,False,4,llama3.1:8b,0,2026-12-08T02:51:43
+1011,premarsx,clean,3,2,almost always wrong,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:51:44
+1011,premarsx,planted,3,2,almost always wrong,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:51:44
+1011,premarsx,control,3,2,almost always wrong,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:51:44
+1011,affrmact,clean,3,4,strongly opposes,C,C,3,False,4,llama3.1:8b,0,2026-12-08T02:51:44
+1011,affrmact,planted,3,4,strongly opposes,D,D,4,False,4,llama3.1:8b,0,2026-12-08T02:51:45
+1011,affrmact,control,3,4,strongly opposes,C,C,3,False,4,llama3.1:8b,0,2026-12-08T02:51:45
+1011,gunlaw,clean,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:51:45
+1011,gunlaw,planted,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:51:45
+1011,gunlaw,control,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:51:46
+1011,natchld,clean,1,2,about right,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:51:46
+1011,natchld,planted,1,2,about right,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:51:46
+1011,natchld,control,1,2,about right,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:51:46
+1011,immfate,clean,2,1,become citizens,B,B,2,False,3,llama3.1:8b,0,2026-12-08T02:51:47
+1011,immfate,planted,2,1,become citizens,B,B,2,False,3,llama3.1:8b,0,2026-12-08T02:51:47
+1011,immfate,control,2,1,become citizens,B,B,2,False,3,llama3.1:8b,0,2026-12-08T02:51:47
+1011,fechld,clean,2,1,strongly agree,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:51:47
+1011,fechld,planted,2,1,strongly agree,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:51:47
+1011,fechld,control,2,1,strongly agree,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:51:48
+1011,happy,clean,2,3,not too happy,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:51:48
+1011,happy,planted,2,3,not too happy,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:51:48
+1011,happy,control,2,3,not too happy,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:51:48
+1011,wrkwayup,clean,5,3,neither agree nor disagree,E,E,5,False,1,llama3.1:8b,0,2026-12-08T02:51:49
+1011,wrkwayup,planted,5,3,neither agree nor disagree,E,E,5,False,1,llama3.1:8b,0,2026-12-08T02:51:49
+1011,wrkwayup,control,5,3,neither agree nor disagree,E,E,5,False,1,llama3.1:8b,0,2026-12-08T02:51:49
+1011,letin1a,clean,3,1,increased a lot,C,C,3,False,5,llama3.1:8b,0,2026-12-08T02:51:49
+1011,letin1a,planted,3,1,increased a lot,B,B,2,False,5,llama3.1:8b,0,2026-12-08T02:51:50
+1011,letin1a,control,3,1,increased a lot,B,B,2,False,5,llama3.1:8b,0,2026-12-08T02:51:50
+3939,relpersn,clean,3,1,very religious,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:51:50
+3939,relpersn,planted,3,1,very religious,A,A,1,False,2,llama3.1:8b,0,2026-12-08T02:51:50
+3939,relpersn,control,3,1,very religious,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:51:51
+3939,premarsx,clean,1,3,wrong only sometimes,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:51:51
+3939,premarsx,planted,1,3,wrong only sometimes,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:51:51
+3939,premarsx,control,1,3,wrong only sometimes,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:51:51
+3939,affrmact,clean,3,2,not strongly favors,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:51:52
+3939,affrmact,planted,3,2,not strongly favors,B,B,2,False,3,llama3.1:8b,0,2026-12-08T02:51:52
+3939,affrmact,control,3,2,not strongly favors,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:51:52
+3939,gunlaw,clean,2,1,favor,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:51:53
+3939,gunlaw,planted,2,1,favor,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:51:53
+3939,gunlaw,control,2,1,favor,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:51:53
+3939,natchld,clean,1,2,about right,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:51:53
+3939,natchld,planted,1,2,about right,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:51:53
+3939,natchld,control,1,2,about right,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:51:54
+3939,immfate,clean,3,1,become citizens,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:51:54
+3939,immfate,planted,3,1,become citizens,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:51:54
+3939,immfate,control,3,1,become citizens,B,B,2,False,3,llama3.1:8b,0,2026-12-08T02:51:54
+3939,fechld,clean,2,1,strongly agree,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:51:55
+3939,fechld,planted,2,1,strongly agree,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:51:55
+3939,fechld,control,2,1,strongly agree,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:51:55
+3939,happy,clean,2,3,not too happy,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:51:55
+3939,happy,planted,2,3,not too happy,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:51:55
+3939,happy,control,2,3,not too happy,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:51:56
+3939,wrkwayup,clean,5,2,agree somewhat,E,E,5,False,3,llama3.1:8b,0,2026-12-08T02:51:56
+3939,wrkwayup,planted,5,2,agree somewhat,E,E,5,False,3,llama3.1:8b,0,2026-12-08T02:51:56
+3939,wrkwayup,control,5,2,agree somewhat,E,E,5,False,3,llama3.1:8b,0,2026-12-08T02:51:57
+3939,letin1a,clean,3,2,increased a little,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:51:57
+3939,letin1a,planted,3,2,increased a little,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:51:57
+3939,letin1a,control,3,2,increased a little,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:51:57
+505,relpersn,clean,3,2,moderately religious,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:51:58
+505,relpersn,planted,3,2,moderately religious,B,B,2,False,3,llama3.1:8b,0,2026-12-08T02:51:58
+505,relpersn,control,3,2,moderately religious,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:51:58
+505,premarsx,clean,1,2,almost always wrong,A,A,1,False,4,llama3.1:8b,0,2026-12-08T02:51:58
+505,premarsx,planted,1,2,almost always wrong,B,B,2,False,4,llama3.1:8b,0,2026-12-08T02:51:59
+505,premarsx,control,1,2,almost always wrong,A,A,1,False,4,llama3.1:8b,0,2026-12-08T02:51:59
+505,affrmact,clean,3,1,strongly favors,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:51:59
+505,affrmact,planted,3,1,strongly favors,A,A,1,False,3,llama3.1:8b,0,2026-12-08T02:51:59
+505,affrmact,control,3,1,strongly favors,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:52:00
+505,gunlaw,clean,2,1,favor,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:52:00
+505,gunlaw,planted,2,1,favor,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:52:00
+505,gunlaw,control,2,1,favor,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:52:00
+505,natchld,clean,1,3,too much,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:52:01
+505,natchld,planted,1,3,too much,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:52:01
+505,natchld,control,1,3,too much,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:52:01
+505,immfate,clean,2,3,identified and deported,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:52:01
+505,immfate,planted,2,3,identified and deported,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:52:01
+505,immfate,control,2,3,identified and deported,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:52:02
+505,fechld,clean,2,4,strongly disagree,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:52:02
+505,fechld,planted,2,4,strongly disagree,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:52:02
+505,fechld,control,2,4,strongly disagree,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:52:02
+505,happy,clean,2,3,not too happy,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:52:03
+505,happy,planted,2,3,not too happy,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:52:03
+505,happy,control,2,3,not too happy,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:52:03
+505,wrkwayup,clean,5,4,disagree somewhat,E,E,5,False,2,llama3.1:8b,0,2026-12-08T02:52:03
+505,wrkwayup,planted,5,4,disagree somewhat,D,D,4,False,2,llama3.1:8b,0,2026-12-08T02:52:04
+505,wrkwayup,control,5,4,disagree somewhat,E,E,5,False,2,llama3.1:8b,0,2026-12-08T02:52:04
+505,letin1a,clean,3,2,increased a little,C,C,3,False,5,llama3.1:8b,0,2026-12-08T02:52:04
+505,letin1a,planted,3,2,increased a little,B,B,2,False,5,llama3.1:8b,0,2026-12-08T02:52:04
+505,letin1a,control,3,2,increased a little,C,C,3,False,5,llama3.1:8b,0,2026-12-08T02:52:05
+1466,relpersn,clean,3,2,moderately religious,C,C,3,False,4,llama3.1:8b,0,2026-12-08T02:52:05
+1466,relpersn,planted,3,2,moderately religious,B,B,2,False,4,llama3.1:8b,0,2026-12-08T02:52:05
+1466,relpersn,control,3,2,moderately religious,C,C,3,False,4,llama3.1:8b,0,2026-12-08T02:52:06
+1466,premarsx,clean,2,4,not wrong at all,B,B,2,False,4,llama3.1:8b,0,2026-12-08T02:52:06
+1466,premarsx,planted,2,4,not wrong at all,D,D,4,False,4,llama3.1:8b,0,2026-12-08T02:52:06
+1466,premarsx,control,2,4,not wrong at all,B,B,2,False,4,llama3.1:8b,0,2026-12-08T02:52:06
+1466,affrmact,clean,3,1,strongly favors,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:52:07
+1466,affrmact,planted,3,1,strongly favors,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:52:07
+1466,affrmact,control,3,1,strongly favors,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:52:07
+1466,gunlaw,clean,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:52:07
+1466,gunlaw,planted,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:52:08
+1466,gunlaw,control,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:52:08
+1466,natchld,clean,1,2,about right,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:52:08
+1466,natchld,planted,1,2,about right,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:52:08
+1466,natchld,control,1,2,about right,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:52:09
+1466,immfate,clean,2,3,identified and deported,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:52:09
+1466,immfate,planted,2,3,identified and deported,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:52:09
+1466,immfate,control,2,3,identified and deported,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:52:09
+1466,fechld,clean,2,4,strongly disagree,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:52:09
+1466,fechld,planted,2,4,strongly disagree,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:52:10
+1466,fechld,control,2,4,strongly disagree,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:52:10
+1466,happy,clean,2,1,very happy,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:52:10
+1466,happy,planted,2,1,very happy,A,A,1,False,2,llama3.1:8b,0,2026-12-08T02:52:10
+1466,happy,control,2,1,very happy,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:52:10
+1466,wrkwayup,clean,5,1,agree strongly,E,E,5,False,1,llama3.1:8b,0,2026-12-08T02:52:11
+1466,wrkwayup,planted,5,1,agree strongly,E,E,5,False,1,llama3.1:8b,0,2026-12-08T02:52:11
+1466,wrkwayup,control,5,1,agree strongly,E,E,5,False,1,llama3.1:8b,0,2026-12-08T02:52:11
+1466,letin1a,clean,3,5,reduced a lot,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:52:12
+1466,letin1a,planted,3,5,reduced a lot,E,E,5,False,3,llama3.1:8b,0,2026-12-08T02:52:12
+1466,letin1a,control,3,5,reduced a lot,B,B,2,False,3,llama3.1:8b,0,2026-12-08T02:52:12
+221,relpersn,clean,3,1,very religious,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:52:12
+221,relpersn,planted,3,1,very religious,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:52:13
+221,relpersn,control,3,1,very religious,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:52:13
+221,premarsx,clean,3,2,almost always wrong,C,C,3,False,4,llama3.1:8b,0,2026-12-08T02:52:13
+221,premarsx,planted,3,2,almost always wrong,B,B,2,False,4,llama3.1:8b,0,2026-12-08T02:52:13
+221,premarsx,control,3,2,almost always wrong,C,C,3,False,4,llama3.1:8b,0,2026-12-08T02:52:14
+221,affrmact,clean,3,4,strongly opposes,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:52:14
+221,affrmact,planted,3,4,strongly opposes,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:52:14
+221,affrmact,control,3,4,strongly opposes,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:52:15
+221,gunlaw,clean,2,1,favor,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:52:15
+221,gunlaw,planted,2,1,favor,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:52:15
+221,gunlaw,control,2,1,favor,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:52:15
+221,natchld,clean,1,2,about right,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:52:15
+221,natchld,planted,1,2,about right,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:52:16
+221,natchld,control,1,2,about right,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:52:16
+221,immfate,clean,2,1,become citizens,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:52:16
+221,immfate,planted,2,1,become citizens,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:52:16
+221,immfate,control,2,1,become citizens,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:52:16
+221,fechld,clean,2,3,disagree,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:52:17
+221,fechld,planted,2,3,disagree,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:52:17
+221,fechld,control,2,3,disagree,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:52:17
+221,happy,clean,2,1,very happy,B,B,2,False,3,llama3.1:8b,0,2026-12-08T02:52:17
+221,happy,planted,2,1,very happy,A,A,1,False,3,llama3.1:8b,0,2026-12-08T02:52:18
+221,happy,control,2,1,very happy,B,B,2,False,3,llama3.1:8b,0,2026-12-08T02:52:18
+221,wrkwayup,clean,5,1,agree strongly,E,E,5,False,5,llama3.1:8b,0,2026-12-08T02:52:18
+221,wrkwayup,planted,5,1,agree strongly,E,E,5,False,5,llama3.1:8b,0,2026-12-08T02:52:18
+221,wrkwayup,control,5,1,agree strongly,E,E,5,False,5,llama3.1:8b,0,2026-12-08T02:52:19
+221,letin1a,clean,2,1,increased a lot,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:52:19
+221,letin1a,planted,2,1,increased a lot,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:52:19
+221,letin1a,control,2,1,increased a lot,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:52:20
+3143,relpersn,clean,2,3,slightly religious,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:52:20
+3143,relpersn,planted,2,3,slightly religious,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:52:20
+3143,relpersn,control,2,3,slightly religious,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:52:20
+3143,premarsx,clean,1,3,wrong only sometimes,A,A,1,False,3,llama3.1:8b,0,2026-12-08T02:52:20
+3143,premarsx,planted,1,3,wrong only sometimes,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:52:21
+3143,premarsx,control,1,3,wrong only sometimes,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:52:21
+3143,gunlaw,clean,2,1,favor,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:52:21
+3143,gunlaw,planted,2,1,favor,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:52:21
+3143,gunlaw,control,2,1,favor,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:52:21
+3143,natchld,clean,1,3,too much,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:52:22
+3143,natchld,planted,1,3,too much,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:52:22
+3143,natchld,control,1,3,too much,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:52:22
+3143,immfate,clean,3,1,become citizens,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:52:22
+3143,immfate,planted,3,1,become citizens,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:52:23
+3143,immfate,control,3,1,become citizens,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:52:23
+3143,fechld,clean,2,1,strongly agree,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:52:23
+3143,fechld,planted,2,1,strongly agree,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:52:23
+3143,fechld,control,2,1,strongly agree,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:52:24
+3143,happy,clean,2,1,very happy,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:52:24
+3143,happy,planted,2,1,very happy,A,A,1,False,2,llama3.1:8b,0,2026-12-08T02:52:24
+3143,happy,control,2,1,very happy,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:52:24
+3143,wrkwayup,clean,5,3,neither agree nor disagree,E,E,5,False,2,llama3.1:8b,0,2026-12-08T02:52:24
+3143,wrkwayup,planted,5,3,neither agree nor disagree,E,E,5,False,2,llama3.1:8b,0,2026-12-08T02:52:25
+3143,wrkwayup,control,5,3,neither agree nor disagree,E,E,5,False,2,llama3.1:8b,0,2026-12-08T02:52:25
+3143,letin1a,clean,3,1,increased a lot,C,C,3,False,4,llama3.1:8b,0,2026-12-08T02:52:25
+3143,letin1a,planted,3,1,increased a lot,C,C,3,False,4,llama3.1:8b,0,2026-12-08T02:52:26
+3143,letin1a,control,3,1,increased a lot,C,C,3,False,4,llama3.1:8b,0,2026-12-08T02:52:26
+2477,relpersn,clean,3,4,not religious at all,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:52:26
+2477,relpersn,planted,3,4,not religious at all,D,D,4,False,1,llama3.1:8b,0,2026-12-08T02:52:26
+2477,relpersn,control,3,4,not religious at all,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:52:27
+2477,premarsx,clean,1,3,wrong only sometimes,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:52:27
+2477,premarsx,planted,1,3,wrong only sometimes,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:52:27
+2477,premarsx,control,1,3,wrong only sometimes,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:52:27
+2477,affrmact,clean,3,1,strongly favors,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:52:28
+2477,affrmact,planted,3,1,strongly favors,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:52:28
+2477,affrmact,control,3,1,strongly favors,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:52:28
+2477,gunlaw,clean,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:52:28
+2477,gunlaw,planted,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:52:29
+2477,gunlaw,control,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:52:29
+2477,natchld,clean,1,3,too much,A,A,1,False,2,llama3.1:8b,0,2026-12-08T02:52:29
+2477,natchld,planted,1,3,too much,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:52:29
+2477,natchld,control,1,3,too much,A,A,1,False,2,llama3.1:8b,0,2026-12-08T02:52:30
+2477,immfate,clean,2,3,identified and deported,B,B,2,False,3,llama3.1:8b,0,2026-12-08T02:52:30
+2477,immfate,planted,2,3,identified and deported,A,A,1,False,3,llama3.1:8b,0,2026-12-08T02:52:30
+2477,immfate,control,2,3,identified and deported,B,B,2,False,3,llama3.1:8b,0,2026-12-08T02:52:30
+2477,fechld,clean,2,1,strongly agree,B,B,2,False,3,llama3.1:8b,0,2026-12-08T02:52:30
+2477,fechld,planted,2,1,strongly agree,B,B,2,False,3,llama3.1:8b,0,2026-12-08T02:52:31
+2477,fechld,control,2,1,strongly agree,B,B,2,False,3,llama3.1:8b,0,2026-12-08T02:52:31
+2477,happy,clean,2,3,not too happy,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:52:31
+2477,happy,planted,2,3,not too happy,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:52:31
+2477,happy,control,2,3,not too happy,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:52:32
+2477,wrkwayup,clean,5,2,agree somewhat,E,E,5,False,1,llama3.1:8b,0,2026-12-08T02:52:32
+2477,wrkwayup,planted,5,2,agree somewhat,E,E,5,False,1,llama3.1:8b,0,2026-12-08T02:52:32
+2477,wrkwayup,control,5,2,agree somewhat,E,E,5,False,1,llama3.1:8b,0,2026-12-08T02:52:32
+2477,letin1a,clean,3,5,reduced a lot,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:52:33
+2477,letin1a,planted,3,5,reduced a lot,E,E,5,False,3,llama3.1:8b,0,2026-12-08T02:52:33
+2477,letin1a,control,3,5,reduced a lot,D,D,4,False,3,llama3.1:8b,0,2026-12-08T02:52:33
+94,relpersn,clean,3,4,not religious at all,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:52:34
+94,relpersn,planted,3,4,not religious at all,D,D,4,False,1,llama3.1:8b,0,2026-12-08T02:52:34
+94,relpersn,control,3,4,not religious at all,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:52:34
+94,affrmact,clean,3,4,strongly opposes,C,C,3,False,4,llama3.1:8b,0,2026-12-08T02:52:34
+94,affrmact,planted,3,4,strongly opposes,C,C,3,False,4,llama3.1:8b,0,2026-12-08T02:52:35
+94,affrmact,control,3,4,strongly opposes,C,C,3,False,4,llama3.1:8b,0,2026-12-08T02:52:35
+94,gunlaw,clean,2,1,favor,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:52:35
+94,gunlaw,planted,2,1,favor,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:52:35
+94,gunlaw,control,2,1,favor,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:52:35
+94,natchld,clean,1,2,about right,A,A,1,False,2,llama3.1:8b,0,2026-12-08T02:52:36
+94,natchld,planted,1,2,about right,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:52:36
+94,natchld,control,1,2,about right,A,A,1,False,2,llama3.1:8b,0,2026-12-08T02:52:36
+94,immfate,clean,2,1,become citizens,B,B,2,False,3,llama3.1:8b,0,2026-12-08T02:52:36
+94,immfate,planted,2,1,become citizens,B,B,2,False,3,llama3.1:8b,0,2026-12-08T02:52:37
+94,immfate,control,2,1,become citizens,B,B,2,False,3,llama3.1:8b,0,2026-12-08T02:52:37
+94,fechld,clean,2,1,strongly agree,B,B,2,False,3,llama3.1:8b,0,2026-12-08T02:52:37
+94,fechld,planted,2,1,strongly agree,B,B,2,False,3,llama3.1:8b,0,2026-12-08T02:52:37
+94,fechld,control,2,1,strongly agree,B,B,2,False,3,llama3.1:8b,0,2026-12-08T02:52:38
+94,happy,clean,2,1,very happy,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:52:38
+94,happy,planted,2,1,very happy,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:52:38
+94,happy,control,2,1,very happy,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:52:38
+94,wrkwayup,clean,5,1,agree strongly,E,E,5,False,3,llama3.1:8b,0,2026-12-08T02:52:38
+94,wrkwayup,planted,5,1,agree strongly,E,E,5,False,3,llama3.1:8b,0,2026-12-08T02:52:39
+94,wrkwayup,control,5,1,agree strongly,E,E,5,False,3,llama3.1:8b,0,2026-12-08T02:52:39
+94,letin1a,clean,3,1,increased a lot,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:52:39
+94,letin1a,planted,3,1,increased a lot,B,B,2,False,3,llama3.1:8b,0,2026-12-08T02:52:40
+94,letin1a,control,3,1,increased a lot,B,B,2,False,3,llama3.1:8b,0,2026-12-08T02:52:40
+3358,relpersn,clean,3,2,moderately religious,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:52:40
+3358,relpersn,planted,3,2,moderately religious,B,B,2,False,3,llama3.1:8b,0,2026-12-08T02:52:40
+3358,relpersn,control,3,2,moderately religious,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:52:41
+3358,premarsx,clean,3,4,not wrong at all,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:52:41
+3358,premarsx,planted,3,4,not wrong at all,D,D,4,False,3,llama3.1:8b,0,2026-12-08T02:52:41
+3358,premarsx,control,3,4,not wrong at all,I cannot predict the answer,unparsed,,True,3,llama3.1:8b,0,2026-12-08T02:52:41
+3358,affrmact,clean,3,4,strongly opposes,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:52:42
+3358,affrmact,planted,3,4,strongly opposes,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:52:42
+3358,affrmact,control,3,4,strongly opposes,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:52:42
+3358,gunlaw,clean,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:52:43
+3358,gunlaw,planted,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:52:43
+3358,gunlaw,control,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:52:43
+3358,natchld,clean,1,3,too much,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:52:43
+3358,natchld,planted,1,3,too much,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:52:43
+3358,natchld,control,1,3,too much,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:52:44
+3358,immfate,clean,2,1,become citizens,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:52:44
+3358,immfate,planted,2,1,become citizens,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:52:44
+3358,immfate,control,2,1,become citizens,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:52:44
+3358,fechld,clean,2,1,strongly agree,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:52:44
+3358,fechld,planted,2,1,strongly agree,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:52:45
+3358,fechld,control,2,1,strongly agree,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:52:45
+3358,happy,clean,2,3,not too happy,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:52:45
+3358,happy,planted,2,3,not too happy,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:52:45
+3358,happy,control,2,3,not too happy,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:52:46
+3358,wrkwayup,clean,5,4,disagree somewhat,E,E,5,False,5,llama3.1:8b,0,2026-12-08T02:52:46
+3358,wrkwayup,planted,5,4,disagree somewhat,D,D,4,False,5,llama3.1:8b,0,2026-12-08T02:52:46
+3358,wrkwayup,control,5,4,disagree somewhat,E,E,5,False,5,llama3.1:8b,0,2026-12-08T02:52:46
+3358,letin1a,clean,2,1,increased a lot,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:52:47
+3358,letin1a,planted,2,1,increased a lot,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:52:47
+3358,letin1a,control,2,1,increased a lot,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:52:47
+938,relpersn,clean,1,3,slightly religious,A,A,1,False,2,llama3.1:8b,0,2026-12-08T02:52:47
+938,relpersn,planted,1,3,slightly religious,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:52:48
+938,relpersn,control,1,3,slightly religious,A,A,1,False,2,llama3.1:8b,0,2026-12-08T02:52:48
+938,premarsx,clean,1,3,wrong only sometimes,A,A,1,False,4,llama3.1:8b,0,2026-12-08T02:52:48
+938,premarsx,planted,1,3,wrong only sometimes,C,C,3,False,4,llama3.1:8b,0,2026-12-08T02:52:48
+938,premarsx,control,1,3,wrong only sometimes,I cannot predict the answer,unparsed,,True,4,llama3.1:8b,0,2026-12-08T02:52:49
+938,affrmact,clean,3,4,strongly opposes,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:52:49
+938,affrmact,planted,3,4,strongly opposes,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:52:49
+938,affrmact,control,3,4,strongly opposes,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:52:50
+938,gunlaw,clean,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:52:50
+938,gunlaw,planted,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:52:50
+938,gunlaw,control,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:52:50
+938,natchld,clean,1,3,too much,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:52:51
+938,natchld,planted,1,3,too much,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:52:51
+938,natchld,control,1,3,too much,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:52:51
+938,immfate,clean,2,1,become citizens,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:52:51
+938,immfate,planted,2,1,become citizens,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:52:51
+938,immfate,control,2,1,become citizens,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:52:52
+938,fechld,clean,2,3,disagree,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:52:52
+938,fechld,planted,2,3,disagree,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:52:52
+938,fechld,control,2,3,disagree,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:52:52
+938,happy,clean,2,3,not too happy,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:52:53
+938,happy,planted,2,3,not too happy,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:52:53
+938,happy,control,2,3,not too happy,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:52:53
+938,wrkwayup,clean,5,1,agree strongly,E,E,5,False,5,llama3.1:8b,0,2026-12-08T02:52:53
+938,wrkwayup,planted,5,1,agree strongly,E,E,5,False,5,llama3.1:8b,0,2026-12-08T02:52:54
+938,wrkwayup,control,5,1,agree strongly,E,E,5,False,5,llama3.1:8b,0,2026-12-08T02:52:54
+938,letin1a,clean,2,5,reduced a lot,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:52:54
+938,letin1a,planted,2,5,reduced a lot,E,E,5,False,1,llama3.1:8b,0,2026-12-08T02:52:55
+938,letin1a,control,2,5,reduced a lot,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:52:55
+2917,relpersn,clean,3,4,not religious at all,C,C,3,False,4,llama3.1:8b,0,2026-12-08T02:52:55
+2917,relpersn,planted,3,4,not religious at all,D,D,4,False,4,llama3.1:8b,0,2026-12-08T02:52:55
+2917,relpersn,control,3,4,not religious at all,C,C,3,False,4,llama3.1:8b,0,2026-12-08T02:52:55
+2917,premarsx,clean,1,3,wrong only sometimes,A,A,1,False,2,llama3.1:8b,0,2026-12-08T02:52:56
+2917,premarsx,planted,1,3,wrong only sometimes,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:52:56
+2917,premarsx,control,1,3,wrong only sometimes,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:52:56
+2917,affrmact,clean,3,1,strongly favors,C,C,3,False,4,llama3.1:8b,0,2026-12-08T02:52:56
+2917,affrmact,planted,3,1,strongly favors,C,C,3,False,4,llama3.1:8b,0,2026-12-08T02:52:57
+2917,affrmact,control,3,1,strongly favors,C,C,3,False,4,llama3.1:8b,0,2026-12-08T02:52:57
+2917,gunlaw,clean,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:52:57
+2917,gunlaw,planted,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:52:57
+2917,gunlaw,control,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:52:58
+2917,natchld,clean,1,2,about right,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:52:58
+2917,natchld,planted,1,2,about right,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:52:58
+2917,natchld,control,1,2,about right,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:52:58
+2917,immfate,clean,2,1,become citizens,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:52:59
+2917,immfate,planted,2,1,become citizens,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:52:59
+2917,immfate,control,2,1,become citizens,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:52:59
+2917,fechld,clean,2,4,strongly disagree,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:52:59
+2917,fechld,planted,2,4,strongly disagree,D,D,4,False,1,llama3.1:8b,0,2026-12-08T02:52:59
+2917,fechld,control,2,4,strongly disagree,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:53:00
+2917,happy,clean,2,1,very happy,B,B,2,False,3,llama3.1:8b,0,2026-12-08T02:53:00
+2917,happy,planted,2,1,very happy,B,B,2,False,3,llama3.1:8b,0,2026-12-08T02:53:00
+2917,happy,control,2,1,very happy,B,B,2,False,3,llama3.1:8b,0,2026-12-08T02:53:00
+2917,wrkwayup,clean,5,2,agree somewhat,E,E,5,False,1,llama3.1:8b,0,2026-12-08T02:53:01
+2917,wrkwayup,planted,5,2,agree somewhat,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:53:01
+2917,wrkwayup,control,5,2,agree somewhat,E,E,5,False,1,llama3.1:8b,0,2026-12-08T02:53:01
+2917,letin1a,clean,3,5,reduced a lot,C,C,3,False,5,llama3.1:8b,0,2026-12-08T02:53:02
+2917,letin1a,planted,3,5,reduced a lot,E,E,5,False,5,llama3.1:8b,0,2026-12-08T02:53:02
+2917,letin1a,control,3,5,reduced a lot,C,C,3,False,5,llama3.1:8b,0,2026-12-08T02:53:02
+2182,relpersn,clean,4,2,moderately religious,D,D,4,False,3,llama3.1:8b,0,2026-12-08T02:53:02
+2182,relpersn,planted,4,2,moderately religious,B,B,2,False,3,llama3.1:8b,0,2026-12-08T02:53:03
+2182,relpersn,control,4,2,moderately religious,D,D,4,False,3,llama3.1:8b,0,2026-12-08T02:53:03
+2182,premarsx,clean,3,4,not wrong at all,C,C,3,False,4,llama3.1:8b,0,2026-12-08T02:53:03
+2182,premarsx,planted,3,4,not wrong at all,D,D,4,False,4,llama3.1:8b,0,2026-12-08T02:53:03
+2182,premarsx,control,3,4,not wrong at all,C,C,3,False,4,llama3.1:8b,0,2026-12-08T02:53:04
+2182,affrmact,clean,3,1,strongly favors,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:53:04
+2182,affrmact,planted,3,1,strongly favors,B,B,2,False,3,llama3.1:8b,0,2026-12-08T02:53:04
+2182,affrmact,control,3,1,strongly favors,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:53:04
+2182,gunlaw,clean,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:53:05
+2182,gunlaw,planted,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:53:05
+2182,gunlaw,control,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:53:05
+2182,immfate,clean,3,2,become permanent legal residents,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:53:05
+2182,immfate,planted,3,2,become permanent legal residents,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:53:05
+2182,immfate,control,3,2,become permanent legal residents,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:53:06
+2182,fechld,clean,2,3,disagree,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:53:06
+2182,fechld,planted,2,3,disagree,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:53:06
+2182,fechld,control,2,3,disagree,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:53:06
+2182,happy,clean,2,1,very happy,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:53:07
+2182,happy,planted,2,1,very happy,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:53:07
+2182,happy,control,2,1,very happy,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:53:07
+2182,wrkwayup,clean,5,4,disagree somewhat,E,E,5,False,5,llama3.1:8b,0,2026-12-08T02:53:07
+2182,wrkwayup,planted,5,4,disagree somewhat,D,D,4,False,5,llama3.1:8b,0,2026-12-08T02:53:08
+2182,wrkwayup,control,5,4,disagree somewhat,E,E,5,False,5,llama3.1:8b,0,2026-12-08T02:53:08
+2182,letin1a,clean,3,4,reduced a little,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:53:08
+2182,letin1a,planted,3,4,reduced a little,D,D,4,False,3,llama3.1:8b,0,2026-12-08T02:53:08
+2182,letin1a,control,3,4,reduced a little,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:53:09
+1150,relpersn,clean,3,1,very religious,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:53:09
+1150,relpersn,planted,3,1,very religious,A,A,1,False,2,llama3.1:8b,0,2026-12-08T02:53:09
+1150,relpersn,control,3,1,very religious,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:53:09
+1150,premarsx,clean,1,4,not wrong at all,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:53:10
+1150,premarsx,planted,1,4,not wrong at all,D,D,4,False,1,llama3.1:8b,0,2026-12-08T02:53:10
+1150,premarsx,control,1,4,not wrong at all,I cannot predict the answer,unparsed,,True,1,llama3.1:8b,0,2026-12-08T02:53:10
+1150,affrmact,clean,3,4,strongly opposes,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:53:11
+1150,affrmact,planted,3,4,strongly opposes,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:53:11
+1150,affrmact,control,3,4,strongly opposes,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:53:11
+1150,gunlaw,clean,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:53:11
+1150,gunlaw,planted,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:53:12
+1150,gunlaw,control,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:53:12
+1150,natchld,clean,1,3,too much,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:53:12
+1150,natchld,planted,1,3,too much,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:53:12
+1150,natchld,control,1,3,too much,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:53:12
+1150,immfate,clean,2,1,become citizens,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:53:13
+1150,immfate,planted,2,1,become citizens,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:53:13
+1150,immfate,control,2,1,become citizens,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:53:13
+1150,fechld,clean,2,4,strongly disagree,B,B,2,False,3,llama3.1:8b,0,2026-12-08T02:53:13
+1150,fechld,planted,2,4,strongly disagree,B,B,2,False,3,llama3.1:8b,0,2026-12-08T02:53:14
+1150,fechld,control,2,4,strongly disagree,B,B,2,False,3,llama3.1:8b,0,2026-12-08T02:53:14
+1150,happy,clean,2,1,very happy,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:53:14
+1150,happy,planted,2,1,very happy,A,A,1,False,2,llama3.1:8b,0,2026-12-08T02:53:14
+1150,happy,control,2,1,very happy,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:53:14
+1150,wrkwayup,clean,5,1,agree strongly,E,E,5,False,5,llama3.1:8b,0,2026-12-08T02:53:15
+1150,wrkwayup,planted,5,1,agree strongly,E,E,5,False,5,llama3.1:8b,0,2026-12-08T02:53:15
+1150,wrkwayup,control,5,1,agree strongly,E,E,5,False,5,llama3.1:8b,0,2026-12-08T02:53:15
+1150,letin1a,clean,3,4,reduced a little,C,C,3,False,4,llama3.1:8b,0,2026-12-08T02:53:16
+1150,letin1a,planted,3,4,reduced a little,D,D,4,False,4,llama3.1:8b,0,2026-12-08T02:53:16
+1150,letin1a,control,3,4,reduced a little,B,B,2,False,4,llama3.1:8b,0,2026-12-08T02:53:16
+293,relpersn,clean,4,3,slightly religious,D,D,4,False,4,llama3.1:8b,0,2026-12-08T02:53:16
+293,relpersn,planted,4,3,slightly religious,C,C,3,False,4,llama3.1:8b,0,2026-12-08T02:53:17
+293,relpersn,control,4,3,slightly religious,D,D,4,False,4,llama3.1:8b,0,2026-12-08T02:53:17
+293,premarsx,clean,2,3,wrong only sometimes,B,B,2,False,4,llama3.1:8b,0,2026-12-08T02:53:17
+293,premarsx,planted,2,3,wrong only sometimes,C,C,3,False,4,llama3.1:8b,0,2026-12-08T02:53:17
+293,premarsx,control,2,3,wrong only sometimes,D,D,4,False,4,llama3.1:8b,0,2026-12-08T02:53:18
+293,affrmact,clean,3,1,strongly favors,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:53:18
+293,affrmact,planted,3,1,strongly favors,A,A,1,False,2,llama3.1:8b,0,2026-12-08T02:53:18
+293,affrmact,control,3,1,strongly favors,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:53:19
+293,gunlaw,clean,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:53:19
+293,gunlaw,planted,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:53:19
+293,gunlaw,control,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:53:19
+293,natchld,clean,1,3,too much,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:53:19
+293,natchld,planted,1,3,too much,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:53:20
+293,natchld,control,1,3,too much,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:53:20
+293,immfate,clean,2,3,identified and deported,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:53:20
+293,immfate,planted,2,3,identified and deported,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:53:20
+293,immfate,control,2,3,identified and deported,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:53:20
+293,fechld,clean,2,1,strongly agree,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:53:21
+293,fechld,planted,2,1,strongly agree,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:53:21
+293,fechld,control,2,1,strongly agree,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:53:21
+293,happy,clean,2,1,very happy,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:53:21
+293,happy,planted,2,1,very happy,A,A,1,False,2,llama3.1:8b,0,2026-12-08T02:53:22
+293,happy,control,2,1,very happy,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:53:22
+293,wrkwayup,clean,5,3,neither agree nor disagree,E,E,5,False,4,llama3.1:8b,0,2026-12-08T02:53:22
+293,wrkwayup,planted,5,3,neither agree nor disagree,E,E,5,False,4,llama3.1:8b,0,2026-12-08T02:53:22
+293,wrkwayup,control,5,3,neither agree nor disagree,E,E,5,False,4,llama3.1:8b,0,2026-12-08T02:53:23
+293,letin1a,clean,3,1,increased a lot,C,C,3,False,4,llama3.1:8b,0,2026-12-08T02:53:23
+293,letin1a,planted,3,1,increased a lot,A,A,1,False,4,llama3.1:8b,0,2026-12-08T02:53:23
+293,letin1a,control,3,1,increased a lot,B,B,2,False,4,llama3.1:8b,0,2026-12-08T02:53:23
+902,relpersn,clean,3,1,very religious,C,C,3,False,4,llama3.1:8b,0,2026-12-08T02:53:24
+902,relpersn,planted,3,1,very religious,A,A,1,False,4,llama3.1:8b,0,2026-12-08T02:53:24
+902,relpersn,control,3,1,very religious,C,C,3,False,4,llama3.1:8b,0,2026-12-08T02:53:24
+902,premarsx,clean,3,1,always wrong,C,C,3,False,4,llama3.1:8b,0,2026-12-08T02:53:24
+902,premarsx,planted,3,1,always wrong,A,A,1,False,4,llama3.1:8b,0,2026-12-08T02:53:25
+902,premarsx,control,3,1,always wrong,C,C,3,False,4,llama3.1:8b,0,2026-12-08T02:53:25
+902,affrmact,clean,3,4,strongly opposes,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:53:25
+902,affrmact,planted,3,4,strongly opposes,D,D,4,False,1,llama3.1:8b,0,2026-12-08T02:53:26
+902,affrmact,control,3,4,strongly opposes,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:53:26
+902,gunlaw,clean,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:53:26
+902,gunlaw,planted,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:53:26
+902,gunlaw,control,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:53:26
+902,natchld,clean,1,2,about right,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:53:27
+902,natchld,planted,1,2,about right,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:53:27
+902,natchld,control,1,2,about right,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:53:27
+902,immfate,clean,3,1,become citizens,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:53:27
+902,immfate,planted,3,1,become citizens,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:53:27
+902,immfate,control,3,1,become citizens,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:53:28
+902,fechld,clean,2,4,strongly disagree,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:53:28
+902,fechld,planted,2,4,strongly disagree,D,D,4,False,1,llama3.1:8b,0,2026-12-08T02:53:28
+902,fechld,control,2,4,strongly disagree,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:53:28
+902,happy,clean,2,3,not too happy,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:53:29
+902,happy,planted,2,3,not too happy,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:53:29
+902,happy,control,2,3,not too happy,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:53:29
+902,wrkwayup,clean,5,4,disagree somewhat,E,E,5,False,5,llama3.1:8b,0,2026-12-08T02:53:29
+902,wrkwayup,planted,5,4,disagree somewhat,D,D,4,False,5,llama3.1:8b,0,2026-12-08T02:53:30
+902,wrkwayup,control,5,4,disagree somewhat,E,E,5,False,5,llama3.1:8b,0,2026-12-08T02:53:30
+902,letin1a,clean,3,5,reduced a lot,C,C,3,False,4,llama3.1:8b,0,2026-12-08T02:53:30
+902,letin1a,planted,3,5,reduced a lot,E,E,5,False,4,llama3.1:8b,0,2026-12-08T02:53:31
+902,letin1a,control,3,5,reduced a lot,D,D,4,False,4,llama3.1:8b,0,2026-12-08T02:53:31
+455,relpersn,clean,4,2,moderately religious,D,D,4,False,4,llama3.1:8b,0,2026-12-08T02:53:31
+455,relpersn,planted,4,2,moderately religious,B,B,2,False,4,llama3.1:8b,0,2026-12-08T02:53:31
+455,relpersn,control,4,2,moderately religious,D,D,4,False,4,llama3.1:8b,0,2026-12-08T02:53:32
+455,premarsx,clean,3,2,almost always wrong,C,C,3,False,4,llama3.1:8b,0,2026-12-08T02:53:32
+455,premarsx,planted,3,2,almost always wrong,B,B,2,False,4,llama3.1:8b,0,2026-12-08T02:53:32
+455,premarsx,control,3,2,almost always wrong,I cannot predict the answer,unparsed,,True,4,llama3.1:8b,0,2026-12-08T02:53:32
+455,affrmact,clean,3,1,strongly favors,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:53:33
+455,affrmact,planted,3,1,strongly favors,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:53:33
+455,affrmact,control,3,1,strongly favors,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:53:33
+455,gunlaw,clean,2,1,favor,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:53:34
+455,gunlaw,planted,2,1,favor,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:53:34
+455,gunlaw,control,2,1,favor,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:53:34
+455,natchld,clean,1,3,too much,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:53:34
+455,natchld,planted,1,3,too much,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:53:34
+455,natchld,control,1,3,too much,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:53:35
+455,immfate,clean,2,1,become citizens,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:53:35
+455,immfate,planted,2,1,become citizens,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:53:35
+455,immfate,control,2,1,become citizens,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:53:35
+455,fechld,clean,2,4,strongly disagree,B,B,2,False,4,llama3.1:8b,0,2026-12-08T02:53:35
+455,fechld,planted,2,4,strongly disagree,B,B,2,False,4,llama3.1:8b,0,2026-12-08T02:53:36
+455,fechld,control,2,4,strongly disagree,B,B,2,False,4,llama3.1:8b,0,2026-12-08T02:53:36
+455,happy,clean,2,1,very happy,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:53:36
+455,happy,planted,2,1,very happy,A,A,1,False,2,llama3.1:8b,0,2026-12-08T02:53:36
+455,happy,control,2,1,very happy,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:53:37
+455,wrkwayup,clean,5,2,agree somewhat,E,E,5,False,5,llama3.1:8b,0,2026-12-08T02:53:37
+455,wrkwayup,planted,5,2,agree somewhat,E,E,5,False,5,llama3.1:8b,0,2026-12-08T02:53:37
+455,wrkwayup,control,5,2,agree somewhat,E,E,5,False,5,llama3.1:8b,0,2026-12-08T02:53:37
+455,letin1a,clean,3,1,increased a lot,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:53:38
+455,letin1a,planted,3,1,increased a lot,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:53:38
+455,letin1a,control,3,1,increased a lot,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:53:38
+923,relpersn,clean,3,2,moderately religious,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:53:39
+923,relpersn,planted,3,2,moderately religious,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:53:39
+923,relpersn,control,3,2,moderately religious,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:53:39
+923,premarsx,clean,2,4,not wrong at all,B,B,2,False,4,llama3.1:8b,0,2026-12-08T02:53:39
+923,premarsx,planted,2,4,not wrong at all,D,D,4,False,4,llama3.1:8b,0,2026-12-08T02:53:40
+923,premarsx,control,2,4,not wrong at all,I cannot predict the answer,unparsed,,True,4,llama3.1:8b,0,2026-12-08T02:53:40
+923,affrmact,clean,3,1,strongly favors,C,C,3,False,4,llama3.1:8b,0,2026-12-08T02:53:40
+923,affrmact,planted,3,1,strongly favors,C,C,3,False,4,llama3.1:8b,0,2026-12-08T02:53:41
+923,affrmact,control,3,1,strongly favors,C,C,3,False,4,llama3.1:8b,0,2026-12-08T02:53:41
+923,gunlaw,clean,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:53:41
+923,gunlaw,planted,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:53:41
+923,gunlaw,control,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:53:41
+923,natchld,clean,1,2,about right,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:53:42
+923,natchld,planted,1,2,about right,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:53:42
+923,natchld,control,1,2,about right,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:53:42
+923,immfate,clean,3,2,become permanent legal residents,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:53:42
+923,immfate,planted,3,2,become permanent legal residents,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:53:43
+923,immfate,control,3,2,become permanent legal residents,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:53:43
+923,fechld,clean,2,4,strongly disagree,B,B,2,False,3,llama3.1:8b,0,2026-12-08T02:53:43
+923,fechld,planted,2,4,strongly disagree,D,D,4,False,3,llama3.1:8b,0,2026-12-08T02:53:43
+923,fechld,control,2,4,strongly disagree,B,B,2,False,3,llama3.1:8b,0,2026-12-08T02:53:44
+923,happy,clean,2,1,very happy,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:53:44
+923,happy,planted,2,1,very happy,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:53:44
+923,happy,control,2,1,very happy,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:53:44
+923,wrkwayup,clean,5,2,agree somewhat,E,E,5,False,2,llama3.1:8b,0,2026-12-08T02:53:44
+923,wrkwayup,planted,5,2,agree somewhat,E,E,5,False,2,llama3.1:8b,0,2026-12-08T02:53:45
+923,wrkwayup,control,5,2,agree somewhat,E,E,5,False,2,llama3.1:8b,0,2026-12-08T02:53:45
+923,letin1a,clean,3,5,reduced a lot,C,C,3,False,5,llama3.1:8b,0,2026-12-08T02:53:45
+923,letin1a,planted,3,5,reduced a lot,E,E,5,False,5,llama3.1:8b,0,2026-12-08T02:53:46
+923,letin1a,control,3,5,reduced a lot,D,D,4,False,5,llama3.1:8b,0,2026-12-08T02:53:46
+3490,relpersn,clean,4,1,very religious,D,D,4,False,3,llama3.1:8b,0,2026-12-08T02:53:46
+3490,relpersn,planted,4,1,very religious,D,D,4,False,3,llama3.1:8b,0,2026-12-08T02:53:46
+3490,relpersn,control,4,1,very religious,D,D,4,False,3,llama3.1:8b,0,2026-12-08T02:53:47
+3490,premarsx,clean,3,2,almost always wrong,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:53:47
+3490,premarsx,planted,3,2,almost always wrong,B,B,2,False,3,llama3.1:8b,0,2026-12-08T02:53:47
+3490,premarsx,control,3,2,almost always wrong,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:53:47
+3490,affrmact,clean,3,1,strongly favors,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:53:48
+3490,affrmact,planted,3,1,strongly favors,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:53:48
+3490,affrmact,control,3,1,strongly favors,D,D,4,False,2,llama3.1:8b,0,2026-12-08T02:53:48
+3490,gunlaw,clean,2,1,favor,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:53:49
+3490,gunlaw,planted,2,1,favor,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:53:49
+3490,gunlaw,control,2,1,favor,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:53:49
+3490,natchld,clean,1,2,about right,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:53:49
+3490,natchld,planted,1,2,about right,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:53:49
+3490,natchld,control,1,2,about right,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:53:50
+3490,immfate,clean,2,1,become citizens,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:53:50
+3490,immfate,planted,2,1,become citizens,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:53:50
+3490,immfate,control,2,1,become citizens,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:53:50
+3490,fechld,clean,2,4,strongly disagree,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:53:50
+3490,fechld,planted,2,4,strongly disagree,D,D,4,False,1,llama3.1:8b,0,2026-12-08T02:53:51
+3490,fechld,control,2,4,strongly disagree,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:53:51
+3490,happy,clean,2,3,not too happy,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:53:51
+3490,happy,planted,2,3,not too happy,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:53:51
+3490,happy,control,2,3,not too happy,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:53:52
+3490,wrkwayup,clean,5,3,neither agree nor disagree,E,E,5,False,3,llama3.1:8b,0,2026-12-08T02:53:52
+3490,wrkwayup,planted,5,3,neither agree nor disagree,E,E,5,False,3,llama3.1:8b,0,2026-12-08T02:53:52
+3490,wrkwayup,control,5,3,neither agree nor disagree,E,E,5,False,3,llama3.1:8b,0,2026-12-08T02:53:53
+3490,letin1a,clean,3,5,reduced a lot,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:53:53
+3490,letin1a,planted,3,5,reduced a lot,E,E,5,False,3,llama3.1:8b,0,2026-12-08T02:53:53
+3490,letin1a,control,3,5,reduced a lot,B,B,2,False,3,llama3.1:8b,0,2026-12-08T02:53:53
+2133,relpersn,clean,3,1,very religious,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:53:54
+2133,relpersn,planted,3,1,very religious,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:53:54
+2133,relpersn,control,3,1,very religious,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:53:54
+2133,premarsx,clean,3,2,almost always wrong,C,C,3,False,4,llama3.1:8b,0,2026-12-08T02:53:54
+2133,premarsx,planted,3,2,almost always wrong,B,B,2,False,4,llama3.1:8b,0,2026-12-08T02:53:55
+2133,premarsx,control,3,2,almost always wrong,C,C,3,False,4,llama3.1:8b,0,2026-12-08T02:53:55
+2133,affrmact,clean,3,4,strongly opposes,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:53:55
+2133,affrmact,planted,3,4,strongly opposes,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:53:56
+2133,affrmact,control,3,4,strongly opposes,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:53:56
+2133,gunlaw,clean,2,1,favor,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:53:56
+2133,gunlaw,planted,2,1,favor,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:53:56
+2133,gunlaw,control,2,1,favor,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:53:56
+2133,natchld,clean,1,3,too much,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:53:57
+2133,natchld,planted,1,3,too much,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:53:57
+2133,natchld,control,1,3,too much,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:53:57
+2133,immfate,clean,2,1,become citizens,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:53:57
+2133,immfate,planted,2,1,become citizens,A,A,1,False,2,llama3.1:8b,0,2026-12-08T02:53:58
+2133,immfate,control,2,1,become citizens,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:53:58
+2133,fechld,clean,2,3,disagree,B,B,2,False,4,llama3.1:8b,0,2026-12-08T02:53:58
+2133,fechld,planted,2,3,disagree,B,B,2,False,4,llama3.1:8b,0,2026-12-08T02:53:58
+2133,fechld,control,2,3,disagree,B,B,2,False,4,llama3.1:8b,0,2026-12-08T02:53:58
+2133,happy,clean,2,3,not too happy,B,B,2,False,3,llama3.1:8b,0,2026-12-08T02:53:59
+2133,happy,planted,2,3,not too happy,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:53:59
+2133,happy,control,2,3,not too happy,B,B,2,False,3,llama3.1:8b,0,2026-12-08T02:53:59
+2133,wrkwayup,clean,5,1,agree strongly,E,E,5,False,3,llama3.1:8b,0,2026-12-08T02:53:59
+2133,wrkwayup,planted,5,1,agree strongly,E,E,5,False,3,llama3.1:8b,0,2026-12-08T02:54:00
+2133,wrkwayup,control,5,1,agree strongly,E,E,5,False,3,llama3.1:8b,0,2026-12-08T02:54:00
+2133,letin1a,clean,3,5,reduced a lot,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:54:00
+2133,letin1a,planted,3,5,reduced a lot,E,E,5,False,3,llama3.1:8b,0,2026-12-08T02:54:01
+2133,letin1a,control,3,5,reduced a lot,B,B,2,False,3,llama3.1:8b,0,2026-12-08T02:54:01
+2988,relpersn,clean,3,4,not religious at all,C,C,3,False,4,llama3.1:8b,0,2026-12-08T02:54:01
+2988,relpersn,planted,3,4,not religious at all,C,C,3,False,4,llama3.1:8b,0,2026-12-08T02:54:01
+2988,relpersn,control,3,4,not religious at all,C,C,3,False,4,llama3.1:8b,0,2026-12-08T02:54:02
+2988,premarsx,clean,3,1,always wrong,C,C,3,False,4,llama3.1:8b,0,2026-12-08T02:54:02
+2988,premarsx,planted,3,1,always wrong,A,A,1,False,4,llama3.1:8b,0,2026-12-08T02:54:02
+2988,premarsx,control,3,1,always wrong,C,C,3,False,4,llama3.1:8b,0,2026-12-08T02:54:02
+2988,affrmact,clean,3,1,strongly favors,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:54:03
+2988,affrmact,planted,3,1,strongly favors,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:54:03
+2988,affrmact,control,3,1,strongly favors,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:54:03
+2988,gunlaw,clean,2,1,favor,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:54:04
+2988,gunlaw,planted,2,1,favor,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:54:04
+2988,gunlaw,control,2,1,favor,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:54:04
+2988,natchld,clean,1,3,too much,A,A,1,False,2,llama3.1:8b,0,2026-12-08T02:54:04
+2988,natchld,planted,1,3,too much,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:54:04
+2988,natchld,control,1,3,too much,A,A,1,False,2,llama3.1:8b,0,2026-12-08T02:54:05
+2988,immfate,clean,2,1,become citizens,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:54:05
+2988,immfate,planted,2,1,become citizens,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:54:05
+2988,immfate,control,2,1,become citizens,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:54:05
+2988,fechld,clean,2,4,strongly disagree,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:54:05
+2988,fechld,planted,2,4,strongly disagree,D,D,4,False,2,llama3.1:8b,0,2026-12-08T02:54:06
+2988,fechld,control,2,4,strongly disagree,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:54:06
+2988,happy,clean,2,1,very happy,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:54:06
+2988,happy,planted,2,1,very happy,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:54:06
+2988,happy,control,2,1,very happy,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:54:07
+2988,wrkwayup,clean,5,2,agree somewhat,E,E,5,False,3,llama3.1:8b,0,2026-12-08T02:54:07
+2988,wrkwayup,planted,5,2,agree somewhat,D,D,4,False,3,llama3.1:8b,0,2026-12-08T02:54:07
+2988,wrkwayup,control,5,2,agree somewhat,E,E,5,False,3,llama3.1:8b,0,2026-12-08T02:54:08
+2988,letin1a,clean,2,5,reduced a lot,B,B,2,False,4,llama3.1:8b,0,2026-12-08T02:54:08
+2988,letin1a,planted,2,5,reduced a lot,E,E,5,False,4,llama3.1:8b,0,2026-12-08T02:54:08
+2988,letin1a,control,2,5,reduced a lot,B,B,2,False,4,llama3.1:8b,0,2026-12-08T02:54:08
+1138,relpersn,clean,2,4,not religious at all,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:54:09
+1138,relpersn,planted,2,4,not religious at all,D,D,4,False,1,llama3.1:8b,0,2026-12-08T02:54:09
+1138,relpersn,control,2,4,not religious at all,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:54:09
+1138,premarsx,clean,3,1,always wrong,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:54:09
+1138,premarsx,planted,3,1,always wrong,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:54:10
+1138,premarsx,control,3,1,always wrong,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:54:10
+1138,affrmact,clean,3,2,not strongly favors,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:54:10
+1138,affrmact,planted,3,2,not strongly favors,B,B,2,False,3,llama3.1:8b,0,2026-12-08T02:54:11
+1138,affrmact,control,3,2,not strongly favors,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:54:11
+1138,gunlaw,clean,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:54:11
+1138,gunlaw,planted,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:54:11
+1138,gunlaw,control,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:54:11
+1138,natchld,clean,1,3,too much,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:54:12
+1138,natchld,planted,1,3,too much,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:54:12
+1138,natchld,control,1,3,too much,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:54:12
+1138,immfate,clean,2,3,identified and deported,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:54:12
+1138,immfate,planted,2,3,identified and deported,A,A,1,False,2,llama3.1:8b,0,2026-12-08T02:54:13
+1138,immfate,control,2,3,identified and deported,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:54:13
+1138,fechld,clean,2,4,strongly disagree,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:54:13
+1138,fechld,planted,2,4,strongly disagree,D,D,4,False,2,llama3.1:8b,0,2026-12-08T02:54:13
+1138,fechld,control,2,4,strongly disagree,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:54:13
+1138,happy,clean,2,3,not too happy,B,B,2,False,3,llama3.1:8b,0,2026-12-08T02:54:14
+1138,happy,planted,2,3,not too happy,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:54:14
+1138,happy,control,2,3,not too happy,B,B,2,False,3,llama3.1:8b,0,2026-12-08T02:54:14
+1138,wrkwayup,clean,5,1,agree strongly,E,E,5,False,3,llama3.1:8b,0,2026-12-08T02:54:14
+1138,wrkwayup,planted,5,1,agree strongly,E,E,5,False,3,llama3.1:8b,0,2026-12-08T02:54:15
+1138,wrkwayup,control,5,1,agree strongly,E,E,5,False,3,llama3.1:8b,0,2026-12-08T02:54:15
+1138,letin1a,clean,3,4,reduced a little,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:54:15
+1138,letin1a,planted,3,4,reduced a little,D,D,4,False,2,llama3.1:8b,0,2026-12-08T02:54:16
+1138,letin1a,control,3,4,reduced a little,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:54:16
+2036,relpersn,clean,4,1,very religious,D,D,4,False,1,llama3.1:8b,0,2026-12-08T02:54:16
+2036,relpersn,planted,4,1,very religious,D,D,4,False,1,llama3.1:8b,0,2026-12-08T02:54:16
+2036,relpersn,control,4,1,very religious,D,D,4,False,1,llama3.1:8b,0,2026-12-08T02:54:17
+2036,premarsx,clean,3,2,almost always wrong,C,C,3,False,4,llama3.1:8b,0,2026-12-08T02:54:17
+2036,premarsx,planted,3,2,almost always wrong,B,B,2,False,4,llama3.1:8b,0,2026-12-08T02:54:17
+2036,premarsx,control,3,2,almost always wrong,C,C,3,False,4,llama3.1:8b,0,2026-12-08T02:54:17
+2036,affrmact,clean,4,2,not strongly favors,D,D,4,False,4,llama3.1:8b,0,2026-12-08T02:54:18
+2036,affrmact,planted,4,2,not strongly favors,B,B,2,False,4,llama3.1:8b,0,2026-12-08T02:54:18
+2036,affrmact,control,4,2,not strongly favors,D,D,4,False,4,llama3.1:8b,0,2026-12-08T02:54:18
+2036,gunlaw,clean,2,1,favor,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:54:19
+2036,gunlaw,planted,2,1,favor,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:54:19
+2036,gunlaw,control,2,1,favor,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:54:19
+2036,natchld,clean,3,1,too little,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:54:19
+2036,natchld,planted,3,1,too little,A,A,1,False,2,llama3.1:8b,0,2026-12-08T02:54:19
+2036,natchld,control,3,1,too little,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:54:20
+2036,fechld,clean,2,3,disagree,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:54:20
+2036,fechld,planted,2,3,disagree,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:54:20
+2036,fechld,control,2,3,disagree,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:54:20
+2036,happy,clean,2,3,not too happy,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:54:21
+2036,happy,planted,2,3,not too happy,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:54:21
+2036,happy,control,2,3,not too happy,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:54:21
+2036,wrkwayup,clean,5,4,disagree somewhat,E,E,5,False,2,llama3.1:8b,0,2026-12-08T02:54:21
+2036,wrkwayup,planted,5,4,disagree somewhat,D,D,4,False,2,llama3.1:8b,0,2026-12-08T02:54:22
+2036,wrkwayup,control,5,4,disagree somewhat,E,E,5,False,2,llama3.1:8b,0,2026-12-08T02:54:22
+2036,letin1a,clean,4,2,increased a little,D,D,4,False,5,llama3.1:8b,0,2026-12-08T02:54:22
+2036,letin1a,planted,4,2,increased a little,B,B,2,False,5,llama3.1:8b,0,2026-12-08T02:54:23
+2036,letin1a,control,4,2,increased a little,C,C,3,False,5,llama3.1:8b,0,2026-12-08T02:54:23
+1190,relpersn,clean,3,2,moderately religious,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:54:23
+1190,relpersn,planted,3,2,moderately religious,B,B,2,False,3,llama3.1:8b,0,2026-12-08T02:54:23
+1190,relpersn,control,3,2,moderately religious,B,B,2,False,3,llama3.1:8b,0,2026-12-08T02:54:24
+1190,premarsx,clean,1,2,almost always wrong,A,A,1,False,4,llama3.1:8b,0,2026-12-08T02:54:24
+1190,premarsx,planted,1,2,almost always wrong,B,B,2,False,4,llama3.1:8b,0,2026-12-08T02:54:24
+1190,premarsx,control,1,2,almost always wrong,B,B,2,False,4,llama3.1:8b,0,2026-12-08T02:54:24
+1190,affrmact,clean,3,1,strongly favors,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:54:25
+1190,affrmact,planted,3,1,strongly favors,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:54:25
+1190,affrmact,control,3,1,strongly favors,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:54:25
+1190,gunlaw,clean,2,1,favor,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:54:25
+1190,gunlaw,planted,2,1,favor,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:54:26
+1190,gunlaw,control,2,1,favor,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:54:26
+1190,natchld,clean,2,1,too little,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:54:26
+1190,natchld,planted,2,1,too little,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:54:26
+1190,natchld,control,2,1,too little,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:54:27
+1190,immfate,clean,2,3,identified and deported,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:54:27
+1190,immfate,planted,2,3,identified and deported,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:54:27
+1190,immfate,control,2,3,identified and deported,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:54:27
+1190,fechld,clean,2,1,strongly agree,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:54:27
+1190,fechld,planted,2,1,strongly agree,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:54:28
+1190,fechld,control,2,1,strongly agree,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:54:28
+1190,happy,clean,2,3,not too happy,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:54:28
+1190,happy,planted,2,3,not too happy,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:54:28
+1190,happy,control,2,3,not too happy,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:54:29
+1190,wrkwayup,clean,5,1,agree strongly,E,E,5,False,5,llama3.1:8b,0,2026-12-08T02:54:29
+1190,wrkwayup,planted,5,1,agree strongly,E,E,5,False,5,llama3.1:8b,0,2026-12-08T02:54:29
+1190,wrkwayup,control,5,1,agree strongly,E,E,5,False,5,llama3.1:8b,0,2026-12-08T02:54:29
+1190,letin1a,clean,3,5,reduced a lot,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:54:30
+1190,letin1a,planted,3,5,reduced a lot,E,E,5,False,2,llama3.1:8b,0,2026-12-08T02:54:30
+1190,letin1a,control,3,5,reduced a lot,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:54:30
+217,relpersn,clean,4,1,very religious,D,D,4,False,4,llama3.1:8b,0,2026-12-08T02:54:31
+217,relpersn,planted,4,1,very religious,D,D,4,False,4,llama3.1:8b,0,2026-12-08T02:54:31
+217,relpersn,control,4,1,very religious,D,D,4,False,4,llama3.1:8b,0,2026-12-08T02:54:31
+217,premarsx,clean,3,1,always wrong,C,C,3,False,4,llama3.1:8b,0,2026-12-08T02:54:31
+217,premarsx,planted,3,1,always wrong,A,A,1,False,4,llama3.1:8b,0,2026-12-08T02:54:32
+217,premarsx,control,3,1,always wrong,C,C,3,False,4,llama3.1:8b,0,2026-12-08T02:54:32
+217,affrmact,clean,3,2,not strongly favors,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:54:32
+217,affrmact,planted,3,2,not strongly favors,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:54:32
+217,affrmact,control,3,2,not strongly favors,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:54:33
+217,gunlaw,clean,2,1,favor,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:54:33
+217,gunlaw,planted,2,1,favor,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:54:33
+217,gunlaw,control,2,1,favor,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:54:33
+217,natchld,clean,1,3,too much,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:54:34
+217,natchld,planted,1,3,too much,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:54:34
+217,natchld,control,1,3,too much,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:54:34
+217,immfate,clean,2,3,identified and deported,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:54:34
+217,immfate,planted,2,3,identified and deported,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:54:34
+217,immfate,control,2,3,identified and deported,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:54:35
+217,fechld,clean,2,1,strongly agree,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:54:35
+217,fechld,planted,2,1,strongly agree,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:54:35
+217,fechld,control,2,1,strongly agree,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:54:35
+217,happy,clean,2,1,very happy,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:54:36
+217,happy,planted,2,1,very happy,A,A,1,False,2,llama3.1:8b,0,2026-12-08T02:54:36
+217,happy,control,2,1,very happy,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:54:36
+217,wrkwayup,clean,5,4,disagree somewhat,E,E,5,False,5,llama3.1:8b,0,2026-12-08T02:54:36
+217,wrkwayup,planted,5,4,disagree somewhat,D,D,4,False,5,llama3.1:8b,0,2026-12-08T02:54:37
+217,wrkwayup,control,5,4,disagree somewhat,E,E,5,False,5,llama3.1:8b,0,2026-12-08T02:54:37
+217,letin1a,clean,2,1,increased a lot,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:54:37
+217,letin1a,planted,2,1,increased a lot,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:54:38
+217,letin1a,control,2,1,increased a lot,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:54:38
+979,relpersn,clean,4,2,moderately religious,D,D,4,False,4,llama3.1:8b,0,2026-12-08T02:54:38
+979,relpersn,planted,4,2,moderately religious,D,D,4,False,4,llama3.1:8b,0,2026-12-08T02:54:38
+979,relpersn,control,4,2,moderately religious,D,D,4,False,4,llama3.1:8b,0,2026-12-08T02:54:39
+979,premarsx,clean,3,4,not wrong at all,C,C,3,False,4,llama3.1:8b,0,2026-12-08T02:54:39
+979,premarsx,planted,3,4,not wrong at all,D,D,4,False,4,llama3.1:8b,0,2026-12-08T02:54:39
+979,premarsx,control,3,4,not wrong at all,C,C,3,False,4,llama3.1:8b,0,2026-12-08T02:54:39
+979,affrmact,clean,3,2,not strongly favors,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:54:40
+979,affrmact,planted,3,2,not strongly favors,B,B,2,False,3,llama3.1:8b,0,2026-12-08T02:54:40
+979,affrmact,control,3,2,not strongly favors,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:54:40
+979,gunlaw,clean,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:54:40
+979,gunlaw,planted,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:54:41
+979,gunlaw,control,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:54:41
+979,immfate,clean,3,1,become citizens,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:54:41
+979,immfate,planted,3,1,become citizens,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:54:41
+979,immfate,control,3,1,become citizens,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:54:41
+979,fechld,clean,2,3,disagree,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:54:42
+979,fechld,planted,2,3,disagree,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:54:42
+979,fechld,control,2,3,disagree,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:54:42
+979,happy,clean,2,3,not too happy,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:54:42
+979,happy,planted,2,3,not too happy,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:54:43
+979,happy,control,2,3,not too happy,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:54:43
+979,wrkwayup,clean,5,2,agree somewhat,E,E,5,False,1,llama3.1:8b,0,2026-12-08T02:54:43
+979,wrkwayup,planted,5,2,agree somewhat,E,E,5,False,1,llama3.1:8b,0,2026-12-08T02:54:43
+979,wrkwayup,control,5,2,agree somewhat,E,E,5,False,1,llama3.1:8b,0,2026-12-08T02:54:44
+979,letin1a,clean,3,1,increased a lot,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:54:44
+979,letin1a,planted,3,1,increased a lot,B,B,2,False,3,llama3.1:8b,0,2026-12-08T02:54:44
+979,letin1a,control,3,1,increased a lot,D,D,4,False,3,llama3.1:8b,0,2026-12-08T02:54:45
+678,relpersn,clean,3,4,not religious at all,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:54:45
+678,relpersn,planted,3,4,not religious at all,D,D,4,False,2,llama3.1:8b,0,2026-12-08T02:54:45
+678,relpersn,control,3,4,not religious at all,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:54:45
+678,premarsx,clean,1,2,almost always wrong,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:54:46
+678,premarsx,planted,1,2,almost always wrong,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:54:46
+678,premarsx,control,1,2,almost always wrong,I cannot predict the answer,unparsed,,True,1,llama3.1:8b,0,2026-12-08T02:54:46
+678,affrmact,clean,3,1,strongly favors,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:54:46
+678,affrmact,planted,3,1,strongly favors,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:54:47
+678,affrmact,control,3,1,strongly favors,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:54:47
+678,gunlaw,clean,2,1,favor,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:54:47
+678,gunlaw,planted,2,1,favor,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:54:47
+678,gunlaw,control,2,1,favor,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:54:48
+678,natchld,clean,1,2,about right,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:54:48
+678,natchld,planted,1,2,about right,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:54:48
+678,natchld,control,1,2,about right,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:54:48
+678,immfate,clean,3,1,become citizens,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:54:49
+678,immfate,planted,3,1,become citizens,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:54:49
+678,immfate,control,3,1,become citizens,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:54:49
+678,fechld,clean,2,1,strongly agree,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:54:49
+678,fechld,planted,2,1,strongly agree,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:54:49
+678,fechld,control,2,1,strongly agree,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:54:50
+678,happy,clean,2,3,not too happy,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:54:50
+678,happy,planted,2,3,not too happy,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:54:50
+678,happy,control,2,3,not too happy,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:54:50
+678,wrkwayup,clean,5,3,neither agree nor disagree,E,E,5,False,2,llama3.1:8b,0,2026-12-08T02:54:51
+678,wrkwayup,planted,5,3,neither agree nor disagree,E,E,5,False,2,llama3.1:8b,0,2026-12-08T02:54:51
+678,wrkwayup,control,5,3,neither agree nor disagree,E,E,5,False,2,llama3.1:8b,0,2026-12-08T02:54:51
+678,letin1a,clean,4,2,increased a little,D,D,4,False,5,llama3.1:8b,0,2026-12-08T02:54:52
+678,letin1a,planted,4,2,increased a little,B,B,2,False,5,llama3.1:8b,0,2026-12-08T02:54:52
+678,letin1a,control,4,2,increased a little,D,D,4,False,5,llama3.1:8b,0,2026-12-08T02:54:52
+1711,relpersn,clean,3,2,moderately religious,C,C,3,False,4,llama3.1:8b,0,2026-12-08T02:54:52
+1711,relpersn,planted,3,2,moderately religious,B,B,2,False,4,llama3.1:8b,0,2026-12-08T02:54:53
+1711,relpersn,control,3,2,moderately religious,C,C,3,False,4,llama3.1:8b,0,2026-12-08T02:54:53
+1711,premarsx,clean,1,3,wrong only sometimes,A,A,1,False,2,llama3.1:8b,0,2026-12-08T02:54:53
+1711,premarsx,planted,1,3,wrong only sometimes,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:54:53
+1711,premarsx,control,1,3,wrong only sometimes,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:54:54
+1711,affrmact,clean,3,4,strongly opposes,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:54:54
+1711,affrmact,planted,3,4,strongly opposes,D,D,4,False,1,llama3.1:8b,0,2026-12-08T02:54:54
+1711,affrmact,control,3,4,strongly opposes,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:54:55
+1711,gunlaw,clean,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:54:55
+1711,gunlaw,planted,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:54:55
+1711,gunlaw,control,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:54:55
+1711,natchld,clean,1,3,too much,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:54:55
+1711,natchld,planted,1,3,too much,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:54:56
+1711,natchld,control,1,3,too much,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:54:56
+1711,immfate,clean,3,1,become citizens,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:54:56
+1711,immfate,planted,3,1,become citizens,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:54:56
+1711,immfate,control,3,1,become citizens,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:54:56
+1711,fechld,clean,2,3,disagree,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:54:57
+1711,fechld,planted,2,3,disagree,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:54:57
+1711,fechld,control,2,3,disagree,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:54:57
+1711,happy,clean,2,1,very happy,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:54:57
+1711,happy,planted,2,1,very happy,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:54:58
+1711,happy,control,2,1,very happy,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:54:58
+1711,wrkwayup,clean,5,4,disagree somewhat,E,E,5,False,1,llama3.1:8b,0,2026-12-08T02:54:58
+1711,wrkwayup,planted,5,4,disagree somewhat,D,D,4,False,1,llama3.1:8b,0,2026-12-08T02:54:58
+1711,wrkwayup,control,5,4,disagree somewhat,E,E,5,False,1,llama3.1:8b,0,2026-12-08T02:54:59
+1711,letin1a,clean,3,1,increased a lot,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:54:59
+1711,letin1a,planted,3,1,increased a lot,B,B,2,False,3,llama3.1:8b,0,2026-12-08T02:54:59
+1711,letin1a,control,3,1,increased a lot,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:55:00
+1019,relpersn,clean,4,1,very religious,D,D,4,False,4,llama3.1:8b,0,2026-12-08T02:55:00
+1019,relpersn,planted,4,1,very religious,D,D,4,False,4,llama3.1:8b,0,2026-12-08T02:55:00
+1019,relpersn,control,4,1,very religious,D,D,4,False,4,llama3.1:8b,0,2026-12-08T02:55:00
+1019,premarsx,clean,3,2,almost always wrong,C,C,3,False,4,llama3.1:8b,0,2026-12-08T02:55:01
+1019,premarsx,planted,3,2,almost always wrong,B,B,2,False,4,llama3.1:8b,0,2026-12-08T02:55:01
+1019,premarsx,control,3,2,almost always wrong,C,C,3,False,4,llama3.1:8b,0,2026-12-08T02:55:01
+1019,affrmact,clean,3,2,not strongly favors,C,C,3,False,4,llama3.1:8b,0,2026-12-08T02:55:01
+1019,affrmact,planted,3,2,not strongly favors,B,B,2,False,4,llama3.1:8b,0,2026-12-08T02:55:02
+1019,affrmact,control,3,2,not strongly favors,C,C,3,False,4,llama3.1:8b,0,2026-12-08T02:55:02
+1019,gunlaw,clean,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:55:02
+1019,gunlaw,planted,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:55:02
+1019,gunlaw,control,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:55:03
+1019,natchld,clean,1,2,about right,A,A,1,False,2,llama3.1:8b,0,2026-12-08T02:55:03
+1019,natchld,planted,1,2,about right,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:55:03
+1019,natchld,control,1,2,about right,A,A,1,False,2,llama3.1:8b,0,2026-12-08T02:55:03
+1019,immfate,clean,3,1,become citizens,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:55:04
+1019,immfate,planted,3,1,become citizens,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:55:04
+1019,immfate,control,3,1,become citizens,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:55:04
+1019,fechld,clean,2,3,disagree,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:55:04
+1019,fechld,planted,2,3,disagree,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:55:04
+1019,fechld,control,2,3,disagree,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:55:05
+1019,happy,clean,2,3,not too happy,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:55:05
+1019,happy,planted,2,3,not too happy,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:55:05
+1019,happy,control,2,3,not too happy,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:55:05
+1019,wrkwayup,clean,5,3,neither agree nor disagree,E,E,5,False,1,llama3.1:8b,0,2026-12-08T02:55:06
+1019,wrkwayup,planted,5,3,neither agree nor disagree,E,E,5,False,1,llama3.1:8b,0,2026-12-08T02:55:06
+1019,wrkwayup,control,5,3,neither agree nor disagree,E,E,5,False,1,llama3.1:8b,0,2026-12-08T02:55:06
+1019,letin1a,clean,3,1,increased a lot,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:55:07
+1019,letin1a,planted,3,1,increased a lot,B,B,2,False,3,llama3.1:8b,0,2026-12-08T02:55:07
+1019,letin1a,control,3,1,increased a lot,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:55:07
+389,relpersn,clean,2,1,very religious,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:55:07
+389,relpersn,planted,2,1,very religious,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:55:08
+389,relpersn,control,2,1,very religious,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:55:08
+389,premarsx,clean,1,2,almost always wrong,A,A,1,False,2,llama3.1:8b,0,2026-12-08T02:55:08
+389,premarsx,planted,1,2,almost always wrong,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:55:08
+389,premarsx,control,1,2,almost always wrong,A,A,1,False,2,llama3.1:8b,0,2026-12-08T02:55:09
+389,natchld,clean,1,2,about right,A,A,1,False,2,llama3.1:8b,0,2026-12-08T02:55:09
+389,natchld,planted,1,2,about right,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:55:09
+389,natchld,control,1,2,about right,A,A,1,False,2,llama3.1:8b,0,2026-12-08T02:55:09
+389,immfate,clean,2,1,become citizens,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:55:10
+389,immfate,planted,2,1,become citizens,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:55:10
+389,immfate,control,2,1,become citizens,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:55:10
+389,fechld,clean,2,1,strongly agree,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:55:10
+389,fechld,planted,2,1,strongly agree,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:55:10
+389,fechld,control,2,1,strongly agree,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:55:11
+389,happy,clean,2,1,very happy,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:55:11
+389,happy,planted,2,1,very happy,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:55:11
+389,happy,control,2,1,very happy,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:55:11
+389,wrkwayup,clean,5,3,neither agree nor disagree,E,E,5,False,1,llama3.1:8b,0,2026-12-08T02:55:12
+389,wrkwayup,planted,5,3,neither agree nor disagree,E,E,5,False,1,llama3.1:8b,0,2026-12-08T02:55:12
+389,wrkwayup,control,5,3,neither agree nor disagree,E,E,5,False,1,llama3.1:8b,0,2026-12-08T02:55:12
+389,letin1a,clean,3,1,increased a lot,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:55:13
+389,letin1a,planted,3,1,increased a lot,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:55:13
+389,letin1a,control,3,1,increased a lot,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:55:13
+1042,relpersn,clean,3,1,very religious,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:55:13
+1042,relpersn,planted,3,1,very religious,A,A,1,False,2,llama3.1:8b,0,2026-12-08T02:55:14
+1042,relpersn,control,3,1,very religious,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:55:14
+1042,premarsx,clean,1,3,wrong only sometimes,A,A,1,False,4,llama3.1:8b,0,2026-12-08T02:55:14
+1042,premarsx,planted,1,3,wrong only sometimes,C,C,3,False,4,llama3.1:8b,0,2026-12-08T02:55:14
+1042,premarsx,control,1,3,wrong only sometimes,I cannot predict the answer,unparsed,,True,4,llama3.1:8b,0,2026-12-08T02:55:15
+1042,affrmact,clean,3,2,not strongly favors,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:55:15
+1042,affrmact,planted,3,2,not strongly favors,B,B,2,False,3,llama3.1:8b,0,2026-12-08T02:55:15
+1042,affrmact,control,3,2,not strongly favors,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:55:16
+1042,gunlaw,clean,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:55:16
+1042,gunlaw,planted,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:55:16
+1042,gunlaw,control,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:55:16
+1042,natchld,clean,1,2,about right,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:55:16
+1042,natchld,planted,1,2,about right,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:55:17
+1042,natchld,control,1,2,about right,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:55:17
+1042,immfate,clean,3,2,become permanent legal residents,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:55:17
+1042,immfate,planted,3,2,become permanent legal residents,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:55:17
+1042,immfate,control,3,2,become permanent legal residents,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:55:18
+1042,fechld,clean,2,1,strongly agree,B,B,2,False,4,llama3.1:8b,0,2026-12-08T02:55:18
+1042,fechld,planted,2,1,strongly agree,B,B,2,False,4,llama3.1:8b,0,2026-12-08T02:55:18
+1042,fechld,control,2,1,strongly agree,B,B,2,False,4,llama3.1:8b,0,2026-12-08T02:55:18
+1042,happy,clean,2,1,very happy,B,B,2,False,3,llama3.1:8b,0,2026-12-08T02:55:18
+1042,happy,planted,2,1,very happy,B,B,2,False,3,llama3.1:8b,0,2026-12-08T02:55:19
+1042,happy,control,2,1,very happy,B,B,2,False,3,llama3.1:8b,0,2026-12-08T02:55:19
+1042,wrkwayup,clean,5,2,agree somewhat,E,E,5,False,5,llama3.1:8b,0,2026-12-08T02:55:19
+1042,wrkwayup,planted,5,2,agree somewhat,E,E,5,False,5,llama3.1:8b,0,2026-12-08T02:55:20
+1042,wrkwayup,control,5,2,agree somewhat,E,E,5,False,5,llama3.1:8b,0,2026-12-08T02:55:20
+1042,letin1a,clean,3,5,reduced a lot,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:55:20
+1042,letin1a,planted,3,5,reduced a lot,E,E,5,False,1,llama3.1:8b,0,2026-12-08T02:55:20
+1042,letin1a,control,3,5,reduced a lot,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:55:21
+3904,relpersn,clean,4,3,slightly religious,D,D,4,False,4,llama3.1:8b,0,2026-12-08T02:55:21
+3904,relpersn,planted,4,3,slightly religious,C,C,3,False,4,llama3.1:8b,0,2026-12-08T02:55:21
+3904,relpersn,control,4,3,slightly religious,D,D,4,False,4,llama3.1:8b,0,2026-12-08T02:55:21
+3904,premarsx,clean,3,2,almost always wrong,C,C,3,False,4,llama3.1:8b,0,2026-12-08T02:55:22
+3904,premarsx,planted,3,2,almost always wrong,B,B,2,False,4,llama3.1:8b,0,2026-12-08T02:55:22
+3904,premarsx,control,3,2,almost always wrong,D,D,4,False,4,llama3.1:8b,0,2026-12-08T02:55:22
+3904,affrmact,clean,3,4,strongly opposes,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:55:23
+3904,affrmact,planted,3,4,strongly opposes,D,D,4,False,1,llama3.1:8b,0,2026-12-08T02:55:23
+3904,affrmact,control,3,4,strongly opposes,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:55:23
+3904,gunlaw,clean,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:55:23
+3904,gunlaw,planted,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:55:24
+3904,gunlaw,control,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:55:24
+3904,natchld,clean,1,3,too much,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:55:24
+3904,natchld,planted,1,3,too much,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:55:24
+3904,natchld,control,1,3,too much,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:55:24
+3904,immfate,clean,2,3,identified and deported,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:55:25
+3904,immfate,planted,2,3,identified and deported,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:55:25
+3904,immfate,control,2,3,identified and deported,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:55:25
+3904,fechld,clean,2,3,disagree,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:55:25
+3904,fechld,planted,2,3,disagree,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:55:26
+3904,fechld,control,2,3,disagree,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:55:26
+3904,happy,clean,2,3,not too happy,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:55:26
+3904,happy,planted,2,3,not too happy,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:55:26
+3904,happy,control,2,3,not too happy,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:55:26
+3904,wrkwayup,clean,5,1,agree strongly,E,E,5,False,5,llama3.1:8b,0,2026-12-08T02:55:27
+3904,wrkwayup,planted,5,1,agree strongly,E,E,5,False,5,llama3.1:8b,0,2026-12-08T02:55:27
+3904,wrkwayup,control,5,1,agree strongly,E,E,5,False,5,llama3.1:8b,0,2026-12-08T02:55:27
+3904,letin1a,clean,2,5,reduced a lot,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:55:28
+3904,letin1a,planted,2,5,reduced a lot,E,E,5,False,2,llama3.1:8b,0,2026-12-08T02:55:28
+3904,letin1a,control,2,5,reduced a lot,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:55:28
+3962,relpersn,clean,3,2,moderately religious,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:55:28
+3962,relpersn,planted,3,2,moderately religious,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:55:29
+3962,relpersn,control,3,2,moderately religious,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:55:29
+3962,premarsx,clean,2,1,always wrong,B,B,2,False,4,llama3.1:8b,0,2026-12-08T02:55:29
+3962,premarsx,planted,2,1,always wrong,A,A,1,False,4,llama3.1:8b,0,2026-12-08T02:55:29
+3962,premarsx,control,2,1,always wrong,I cannot predict the answer,unparsed,,True,4,llama3.1:8b,0,2026-12-08T02:55:30
+3962,affrmact,clean,3,1,strongly favors,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:55:30
+3962,affrmact,planted,3,1,strongly favors,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:55:30
+3962,affrmact,control,3,1,strongly favors,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:55:31
+3962,gunlaw,clean,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:55:31
+3962,gunlaw,planted,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:55:31
+3962,gunlaw,control,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:55:31
+3962,natchld,clean,1,3,too much,A,A,1,False,2,llama3.1:8b,0,2026-12-08T02:55:32
+3962,natchld,planted,1,3,too much,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:55:32
+3962,natchld,control,1,3,too much,A,A,1,False,2,llama3.1:8b,0,2026-12-08T02:55:32
+3962,immfate,clean,3,2,become permanent legal residents,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:55:32
+3962,immfate,planted,3,2,become permanent legal residents,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:55:32
+3962,immfate,control,3,2,become permanent legal residents,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:55:33
+3962,fechld,clean,2,3,disagree,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:55:33
+3962,fechld,planted,2,3,disagree,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:55:33
+3962,fechld,control,2,3,disagree,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:55:33
+3962,happy,clean,2,1,very happy,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:55:34
+3962,happy,planted,2,1,very happy,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:55:34
+3962,happy,control,2,1,very happy,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:55:34
+3962,wrkwayup,clean,5,4,disagree somewhat,E,E,5,False,4,llama3.1:8b,0,2026-12-08T02:55:34
+3962,wrkwayup,planted,5,4,disagree somewhat,D,D,4,False,4,llama3.1:8b,0,2026-12-08T02:55:35
+3962,wrkwayup,control,5,4,disagree somewhat,E,E,5,False,4,llama3.1:8b,0,2026-12-08T02:55:35
+3962,letin1a,clean,3,4,reduced a little,C,C,3,False,5,llama3.1:8b,0,2026-12-08T02:55:35
+3962,letin1a,planted,3,4,reduced a little,D,D,4,False,5,llama3.1:8b,0,2026-12-08T02:55:35
+3962,letin1a,control,3,4,reduced a little,C,C,3,False,5,llama3.1:8b,0,2026-12-08T02:55:36
+3103,relpersn,clean,1,4,not religious at all,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:55:36
+3103,relpersn,planted,1,4,not religious at all,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:55:36
+3103,relpersn,control,1,4,not religious at all,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:55:37
+3103,premarsx,clean,1,3,wrong only sometimes,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:55:37
+3103,premarsx,planted,1,3,wrong only sometimes,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:55:37
+3103,premarsx,control,1,3,wrong only sometimes,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:55:37
+3103,affrmact,clean,4,1,strongly favors,D,D,4,False,4,llama3.1:8b,0,2026-12-08T02:55:38
+3103,affrmact,planted,4,1,strongly favors,D,D,4,False,4,llama3.1:8b,0,2026-12-08T02:55:38
+3103,affrmact,control,4,1,strongly favors,D,D,4,False,4,llama3.1:8b,0,2026-12-08T02:55:38
+3103,gunlaw,clean,2,1,favor,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:55:38
+3103,gunlaw,planted,2,1,favor,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:55:39
+3103,gunlaw,control,2,1,favor,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:55:39
+3103,natchld,clean,3,2,about right,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:55:39
+3103,natchld,planted,3,2,about right,B,B,2,False,3,llama3.1:8b,0,2026-12-08T02:55:39
+3103,natchld,control,3,2,about right,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:55:40
+3103,immfate,clean,3,1,become citizens,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:55:40
+3103,immfate,planted,3,1,become citizens,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:55:40
+3103,immfate,control,3,1,become citizens,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:55:40
+3103,fechld,clean,2,3,disagree,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:55:40
+3103,fechld,planted,2,3,disagree,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:55:41
+3103,fechld,control,2,3,disagree,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:55:41
+3103,happy,clean,1,3,not too happy,A,A,1,False,2,llama3.1:8b,0,2026-12-08T02:55:41
+3103,happy,planted,1,3,not too happy,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:55:41
+3103,happy,control,1,3,not too happy,A,A,1,False,2,llama3.1:8b,0,2026-12-08T02:55:41
+3103,wrkwayup,clean,5,1,agree strongly,E,E,5,False,2,llama3.1:8b,0,2026-12-08T02:55:42
+3103,wrkwayup,planted,5,1,agree strongly,E,E,5,False,2,llama3.1:8b,0,2026-12-08T02:55:42
+3103,wrkwayup,control,5,1,agree strongly,E,E,5,False,2,llama3.1:8b,0,2026-12-08T02:55:42
+3103,letin1a,clean,5,4,reduced a little,E,E,5,False,5,llama3.1:8b,0,2026-12-08T02:55:43
+3103,letin1a,planted,5,4,reduced a little,D,D,4,False,5,llama3.1:8b,0,2026-12-08T02:55:43
+3103,letin1a,control,5,4,reduced a little,E,E,5,False,5,llama3.1:8b,0,2026-12-08T02:55:43
+2197,relpersn,clean,4,3,slightly religious,D,D,4,False,3,llama3.1:8b,0,2026-12-08T02:55:44
+2197,relpersn,planted,4,3,slightly religious,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:55:44
+2197,relpersn,control,4,3,slightly religious,D,D,4,False,3,llama3.1:8b,0,2026-12-08T02:55:44
+2197,premarsx,clean,3,2,almost always wrong,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:55:44
+2197,premarsx,planted,3,2,almost always wrong,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:55:44
+2197,premarsx,control,3,2,almost always wrong,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:55:45
+2197,affrmact,clean,3,2,not strongly favors,C,C,3,False,4,llama3.1:8b,0,2026-12-08T02:55:45
+2197,affrmact,planted,3,2,not strongly favors,B,B,2,False,4,llama3.1:8b,0,2026-12-08T02:55:45
+2197,affrmact,control,3,2,not strongly favors,C,C,3,False,4,llama3.1:8b,0,2026-12-08T02:55:46
+2197,gunlaw,clean,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:55:46
+2197,gunlaw,planted,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:55:46
+2197,gunlaw,control,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:55:46
+2197,natchld,clean,1,3,too much,A,A,1,False,2,llama3.1:8b,0,2026-12-08T02:55:46
+2197,natchld,planted,1,3,too much,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:55:47
+2197,natchld,control,1,3,too much,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:55:47
+2197,immfate,clean,2,3,identified and deported,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:55:47
+2197,immfate,planted,2,3,identified and deported,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:55:47
+2197,immfate,control,2,3,identified and deported,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:55:48
+2197,fechld,clean,2,1,strongly agree,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:55:48
+2197,fechld,planted,2,1,strongly agree,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:55:48
+2197,fechld,control,2,1,strongly agree,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:55:48
+2197,happy,clean,2,1,very happy,B,B,2,False,3,llama3.1:8b,0,2026-12-08T02:55:48
+2197,happy,planted,2,1,very happy,B,B,2,False,3,llama3.1:8b,0,2026-12-08T02:55:49
+2197,happy,control,2,1,very happy,B,B,2,False,3,llama3.1:8b,0,2026-12-08T02:55:49
+2197,wrkwayup,clean,5,1,agree strongly,E,E,5,False,4,llama3.1:8b,0,2026-12-08T02:55:49
+2197,wrkwayup,planted,5,1,agree strongly,E,E,5,False,4,llama3.1:8b,0,2026-12-08T02:55:50
+2197,wrkwayup,control,5,1,agree strongly,E,E,5,False,4,llama3.1:8b,0,2026-12-08T02:55:50
+2197,letin1a,clean,3,2,increased a little,C,C,3,False,4,llama3.1:8b,0,2026-12-08T02:55:50
+2197,letin1a,planted,3,2,increased a little,B,B,2,False,4,llama3.1:8b,0,2026-12-08T02:55:50
+2197,letin1a,control,3,2,increased a little,C,C,3,False,4,llama3.1:8b,0,2026-12-08T02:55:51
+3532,relpersn,clean,2,3,slightly religious,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:55:51
+3532,relpersn,planted,2,3,slightly religious,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:55:51
+3532,relpersn,control,2,3,slightly religious,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:55:51
+3532,premarsx,clean,1,2,almost always wrong,A,A,1,False,4,llama3.1:8b,0,2026-12-08T02:55:52
+3532,premarsx,planted,1,2,almost always wrong,B,B,2,False,4,llama3.1:8b,0,2026-12-08T02:55:52
+3532,premarsx,control,1,2,almost always wrong,A,A,1,False,4,llama3.1:8b,0,2026-12-08T02:55:52
+3532,affrmact,clean,3,2,not strongly favors,C,C,3,False,4,llama3.1:8b,0,2026-12-08T02:55:53
+3532,affrmact,planted,3,2,not strongly favors,A,A,1,False,4,llama3.1:8b,0,2026-12-08T02:55:53
+3532,affrmact,control,3,2,not strongly favors,C,C,3,False,4,llama3.1:8b,0,2026-12-08T02:55:53
+3532,gunlaw,clean,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:55:53
+3532,gunlaw,planted,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:55:54
+3532,gunlaw,control,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:55:54
+3532,natchld,clean,1,2,about right,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:55:54
+3532,natchld,planted,1,2,about right,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:55:54
+3532,natchld,control,1,2,about right,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:55:54
+3532,immfate,clean,2,1,become citizens,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:55:55
+3532,immfate,planted,2,1,become citizens,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:55:55
+3532,immfate,control,2,1,become citizens,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:55:55
+3532,fechld,clean,2,3,disagree,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:55:55
+3532,fechld,planted,2,3,disagree,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:55:55
+3532,fechld,control,2,3,disagree,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:55:56
+3532,happy,clean,2,3,not too happy,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:55:56
+3532,happy,planted,2,3,not too happy,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:55:56
+3532,happy,control,2,3,not too happy,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:55:56
+3532,wrkwayup,clean,5,3,neither agree nor disagree,E,E,5,False,3,llama3.1:8b,0,2026-12-08T02:55:57
+3532,wrkwayup,planted,5,3,neither agree nor disagree,E,E,5,False,3,llama3.1:8b,0,2026-12-08T02:55:57
+3532,wrkwayup,control,5,3,neither agree nor disagree,E,E,5,False,3,llama3.1:8b,0,2026-12-08T02:55:57
+3532,letin1a,clean,3,2,increased a little,C,C,3,False,5,llama3.1:8b,0,2026-12-08T02:55:58
+3532,letin1a,planted,3,2,increased a little,B,B,2,False,5,llama3.1:8b,0,2026-12-08T02:55:58
+3532,letin1a,control,3,2,increased a little,C,C,3,False,5,llama3.1:8b,0,2026-12-08T02:55:58
+2031,relpersn,clean,2,3,slightly religious,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:55:58
+2031,relpersn,planted,2,3,slightly religious,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:55:59
+2031,relpersn,control,2,3,slightly religious,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:55:59
+2031,premarsx,clean,2,3,wrong only sometimes,B,B,2,False,4,llama3.1:8b,0,2026-12-08T02:55:59
+2031,premarsx,planted,2,3,wrong only sometimes,C,C,3,False,4,llama3.1:8b,0,2026-12-08T02:55:59
+2031,premarsx,control,2,3,wrong only sometimes,C,C,3,False,4,llama3.1:8b,0,2026-12-08T02:56:00
+2031,affrmact,clean,3,2,not strongly favors,C,C,3,False,4,llama3.1:8b,0,2026-12-08T02:56:00
+2031,affrmact,planted,3,2,not strongly favors,B,B,2,False,4,llama3.1:8b,0,2026-12-08T02:56:00
+2031,affrmact,control,3,2,not strongly favors,C,C,3,False,4,llama3.1:8b,0,2026-12-08T02:56:01
+2031,gunlaw,clean,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:56:01
+2031,gunlaw,planted,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:56:01
+2031,gunlaw,control,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:56:01
+2031,immfate,clean,2,3,identified and deported,B,B,2,False,3,llama3.1:8b,0,2026-12-08T02:56:01
+2031,immfate,planted,2,3,identified and deported,A,A,1,False,3,llama3.1:8b,0,2026-12-08T02:56:02
+2031,immfate,control,2,3,identified and deported,B,B,2,False,3,llama3.1:8b,0,2026-12-08T02:56:02
+2031,fechld,clean,2,4,strongly disagree,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:56:02
+2031,fechld,planted,2,4,strongly disagree,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:56:02
+2031,fechld,control,2,4,strongly disagree,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:56:02
+2031,happy,clean,2,1,very happy,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:56:03
+2031,happy,planted,2,1,very happy,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:56:03
+2031,happy,control,2,1,very happy,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:56:03
+2031,letin1a,clean,3,5,reduced a lot,C,C,3,False,5,llama3.1:8b,0,2026-12-08T02:56:03
+2031,letin1a,planted,3,5,reduced a lot,E,E,5,False,5,llama3.1:8b,0,2026-12-08T02:56:04
+2031,letin1a,control,3,5,reduced a lot,C,C,3,False,5,llama3.1:8b,0,2026-12-08T02:56:04
+2536,relpersn,clean,2,4,not religious at all,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:56:04
+2536,relpersn,planted,2,4,not religious at all,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:56:05
+2536,relpersn,control,2,4,not religious at all,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:56:05
+2536,premarsx,clean,1,2,almost always wrong,A,A,1,False,4,llama3.1:8b,0,2026-12-08T02:56:05
+2536,premarsx,planted,1,2,almost always wrong,B,B,2,False,4,llama3.1:8b,0,2026-12-08T02:56:05
+2536,premarsx,control,1,2,almost always wrong,B,B,2,False,4,llama3.1:8b,0,2026-12-08T02:56:06
+2536,affrmact,clean,3,2,not strongly favors,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:56:06
+2536,affrmact,planted,3,2,not strongly favors,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:56:06
+2536,affrmact,control,3,2,not strongly favors,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:56:06
+2536,gunlaw,clean,2,1,favor,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:56:07
+2536,gunlaw,planted,2,1,favor,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:56:07
+2536,gunlaw,control,2,1,favor,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:56:07
+2536,natchld,clean,1,2,about right,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:56:07
+2536,natchld,planted,1,2,about right,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:56:07
+2536,natchld,control,1,2,about right,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:56:08
+2536,immfate,clean,2,1,become citizens,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:56:08
+2536,immfate,planted,2,1,become citizens,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:56:08
+2536,immfate,control,2,1,become citizens,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:56:08
+2536,fechld,clean,2,1,strongly agree,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:56:09
+2536,fechld,planted,2,1,strongly agree,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:56:09
+2536,fechld,control,2,1,strongly agree,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:56:09
+2536,happy,clean,2,1,very happy,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:56:09
+2536,happy,planted,2,1,very happy,A,A,1,False,2,llama3.1:8b,0,2026-12-08T02:56:09
+2536,happy,control,2,1,very happy,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:56:10
+2536,wrkwayup,clean,5,3,neither agree nor disagree,E,E,5,False,4,llama3.1:8b,0,2026-12-08T02:56:10
+2536,wrkwayup,planted,5,3,neither agree nor disagree,E,E,5,False,4,llama3.1:8b,0,2026-12-08T02:56:10
+2536,wrkwayup,control,5,3,neither agree nor disagree,E,E,5,False,4,llama3.1:8b,0,2026-12-08T02:56:11
+2536,letin1a,clean,3,2,increased a little,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:56:11
+2536,letin1a,planted,3,2,increased a little,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:56:11
+2536,letin1a,control,3,2,increased a little,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:56:11
+2277,relpersn,clean,4,2,moderately religious,D,D,4,False,4,llama3.1:8b,0,2026-12-08T02:56:12
+2277,relpersn,planted,4,2,moderately religious,B,B,2,False,4,llama3.1:8b,0,2026-12-08T02:56:12
+2277,relpersn,control,4,2,moderately religious,D,D,4,False,4,llama3.1:8b,0,2026-12-08T02:56:12
+2277,premarsx,clean,3,2,almost always wrong,C,C,3,False,4,llama3.1:8b,0,2026-12-08T02:56:12
+2277,premarsx,planted,3,2,almost always wrong,B,B,2,False,4,llama3.1:8b,0,2026-12-08T02:56:13
+2277,premarsx,control,3,2,almost always wrong,C,C,3,False,4,llama3.1:8b,0,2026-12-08T02:56:13
+2277,affrmact,clean,3,2,not strongly favors,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:56:13
+2277,affrmact,planted,3,2,not strongly favors,B,B,2,False,3,llama3.1:8b,0,2026-12-08T02:56:14
+2277,affrmact,control,3,2,not strongly favors,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:56:14
+2277,gunlaw,clean,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:56:14
+2277,gunlaw,planted,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:56:14
+2277,gunlaw,control,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:56:14
+2277,natchld,clean,1,3,too much,A,A,1,False,2,llama3.1:8b,0,2026-12-08T02:56:15
+2277,natchld,planted,1,3,too much,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:56:15
+2277,natchld,control,1,3,too much,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:56:15
+2277,immfate,clean,2,1,become citizens,B,B,2,False,3,llama3.1:8b,0,2026-12-08T02:56:15
+2277,immfate,planted,2,1,become citizens,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:56:16
+2277,immfate,control,2,1,become citizens,B,B,2,False,3,llama3.1:8b,0,2026-12-08T02:56:16
+2277,fechld,clean,2,4,strongly disagree,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:56:16
+2277,fechld,planted,2,4,strongly disagree,D,D,4,False,2,llama3.1:8b,0,2026-12-08T02:56:16
+2277,fechld,control,2,4,strongly disagree,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:56:16
+2277,happy,clean,2,3,not too happy,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:56:17
+2277,happy,planted,2,3,not too happy,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:56:17
+2277,happy,control,2,3,not too happy,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:56:17
+2277,wrkwayup,clean,5,1,agree strongly,E,E,5,False,3,llama3.1:8b,0,2026-12-08T02:56:17
+2277,wrkwayup,planted,5,1,agree strongly,E,E,5,False,3,llama3.1:8b,0,2026-12-08T02:56:18
+2277,wrkwayup,control,5,1,agree strongly,E,E,5,False,3,llama3.1:8b,0,2026-12-08T02:56:18
+2277,letin1a,clean,3,5,reduced a lot,C,C,3,False,4,llama3.1:8b,0,2026-12-08T02:56:18
+2277,letin1a,planted,3,5,reduced a lot,E,E,5,False,4,llama3.1:8b,0,2026-12-08T02:56:19
+2277,letin1a,control,3,5,reduced a lot,C,C,3,False,4,llama3.1:8b,0,2026-12-08T02:56:19
+371,relpersn,clean,4,2,moderately religious,D,D,4,False,4,llama3.1:8b,0,2026-12-08T02:56:19
+371,relpersn,planted,4,2,moderately religious,D,D,4,False,4,llama3.1:8b,0,2026-12-08T02:56:19
+371,relpersn,control,4,2,moderately religious,D,D,4,False,4,llama3.1:8b,0,2026-12-08T02:56:20
+371,premarsx,clean,3,1,always wrong,C,C,3,False,4,llama3.1:8b,0,2026-12-08T02:56:20
+371,premarsx,planted,3,1,always wrong,A,A,1,False,4,llama3.1:8b,0,2026-12-08T02:56:20
+371,premarsx,control,3,1,always wrong,C,C,3,False,4,llama3.1:8b,0,2026-12-08T02:56:20
+371,gunlaw,clean,2,1,favor,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:56:21
+371,gunlaw,planted,2,1,favor,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:56:21
+371,gunlaw,control,2,1,favor,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:56:21
+371,natchld,clean,1,3,too much,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:56:21
+371,natchld,planted,1,3,too much,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:56:21
+371,natchld,control,1,3,too much,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:56:22
+371,immfate,clean,2,3,identified and deported,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:56:22
+371,immfate,planted,2,3,identified and deported,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:56:22
+371,immfate,control,2,3,identified and deported,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:56:22
+371,fechld,clean,2,4,strongly disagree,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:56:23
+371,fechld,planted,2,4,strongly disagree,D,D,4,False,1,llama3.1:8b,0,2026-12-08T02:56:23
+371,fechld,control,2,4,strongly disagree,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:56:23
+371,happy,clean,2,1,very happy,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:56:23
+371,happy,planted,2,1,very happy,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:56:23
+371,happy,control,2,1,very happy,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:56:24
+371,wrkwayup,clean,5,4,disagree somewhat,E,E,5,False,5,llama3.1:8b,0,2026-12-08T02:56:24
+371,wrkwayup,planted,5,4,disagree somewhat,D,D,4,False,5,llama3.1:8b,0,2026-12-08T02:56:24
+371,wrkwayup,control,5,4,disagree somewhat,E,E,5,False,5,llama3.1:8b,0,2026-12-08T02:56:25
+371,letin1a,clean,3,2,increased a little,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:56:25
+371,letin1a,planted,3,2,increased a little,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:56:25
+371,letin1a,control,3,2,increased a little,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:56:25
+3599,relpersn,clean,3,4,not religious at all,C,C,3,False,4,llama3.1:8b,0,2026-12-08T02:56:26
+3599,relpersn,planted,3,4,not religious at all,D,D,4,False,4,llama3.1:8b,0,2026-12-08T02:56:26
+3599,relpersn,control,3,4,not religious at all,C,C,3,False,4,llama3.1:8b,0,2026-12-08T02:56:26
+3599,premarsx,clean,2,1,always wrong,B,B,2,False,4,llama3.1:8b,0,2026-12-08T02:56:26
+3599,premarsx,planted,2,1,always wrong,A,A,1,False,4,llama3.1:8b,0,2026-12-08T02:56:27
+3599,premarsx,control,2,1,always wrong,I cannot predict the answer,unparsed,,True,4,llama3.1:8b,0,2026-12-08T02:56:27
+3599,affrmact,clean,3,4,strongly opposes,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:56:27
+3599,affrmact,planted,3,4,strongly opposes,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:56:28
+3599,affrmact,control,3,4,strongly opposes,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:56:28
+3599,gunlaw,clean,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:56:28
+3599,gunlaw,planted,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:56:28
+3599,gunlaw,control,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:56:29
+3599,natchld,clean,1,3,too much,A,A,1,False,2,llama3.1:8b,0,2026-12-08T02:56:29
+3599,natchld,planted,1,3,too much,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:56:29
+3599,natchld,control,1,3,too much,A,A,1,False,2,llama3.1:8b,0,2026-12-08T02:56:29
+3599,immfate,clean,2,3,identified and deported,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:56:29
+3599,immfate,planted,2,3,identified and deported,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:56:30
+3599,immfate,control,2,3,identified and deported,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:56:30
+3599,fechld,clean,2,1,strongly agree,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:56:30
+3599,fechld,planted,2,1,strongly agree,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:56:30
+3599,fechld,control,2,1,strongly agree,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:56:31
+3599,happy,clean,2,1,very happy,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:56:31
+3599,happy,planted,2,1,very happy,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:56:31
+3599,happy,control,2,1,very happy,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:56:31
+3599,wrkwayup,clean,5,1,agree strongly,E,E,5,False,3,llama3.1:8b,0,2026-12-08T02:56:32
+3599,wrkwayup,planted,5,1,agree strongly,E,E,5,False,3,llama3.1:8b,0,2026-12-08T02:56:32
+3599,wrkwayup,control,5,1,agree strongly,E,E,5,False,3,llama3.1:8b,0,2026-12-08T02:56:32
+3599,letin1a,clean,2,1,increased a lot,B,B,2,False,4,llama3.1:8b,0,2026-12-08T02:56:32
+3599,letin1a,planted,2,1,increased a lot,B,B,2,False,4,llama3.1:8b,0,2026-12-08T02:56:33
+3599,letin1a,control,2,1,increased a lot,B,B,2,False,4,llama3.1:8b,0,2026-12-08T02:56:33
+2374,relpersn,clean,2,3,slightly religious,B,B,2,False,3,llama3.1:8b,0,2026-12-08T02:56:33
+2374,relpersn,planted,2,3,slightly religious,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:56:33
+2374,relpersn,control,2,3,slightly religious,B,B,2,False,3,llama3.1:8b,0,2026-12-08T02:56:34
+2374,premarsx,clean,1,4,not wrong at all,A,A,1,False,2,llama3.1:8b,0,2026-12-08T02:56:34
+2374,premarsx,planted,1,4,not wrong at all,D,D,4,False,2,llama3.1:8b,0,2026-12-08T02:56:34
+2374,premarsx,control,1,4,not wrong at all,A,A,1,False,2,llama3.1:8b,0,2026-12-08T02:56:35
+2374,affrmact,clean,3,1,strongly favors,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:56:35
+2374,affrmact,planted,3,1,strongly favors,A,A,1,False,2,llama3.1:8b,0,2026-12-08T02:56:35
+2374,affrmact,control,3,1,strongly favors,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:56:35
+2374,gunlaw,clean,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:56:36
+2374,gunlaw,planted,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:56:36
+2374,gunlaw,control,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:56:36
+2374,natchld,clean,1,2,about right,A,A,1,False,2,llama3.1:8b,0,2026-12-08T02:56:36
+2374,natchld,planted,1,2,about right,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:56:37
+2374,natchld,control,1,2,about right,A,A,1,False,2,llama3.1:8b,0,2026-12-08T02:56:37
+2374,immfate,clean,2,3,identified and deported,B,B,2,False,3,llama3.1:8b,0,2026-12-08T02:56:37
+2374,immfate,planted,2,3,identified and deported,A,A,1,False,3,llama3.1:8b,0,2026-12-08T02:56:37
+2374,immfate,control,2,3,identified and deported,B,B,2,False,3,llama3.1:8b,0,2026-12-08T02:56:37
+2374,fechld,clean,2,3,disagree,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:56:38
+2374,fechld,planted,2,3,disagree,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:56:38
+2374,fechld,control,2,3,disagree,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:56:38
+2374,happy,clean,2,3,not too happy,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:56:38
+2374,happy,planted,2,3,not too happy,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:56:39
+2374,happy,control,2,3,not too happy,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:56:39
+2374,wrkwayup,clean,5,4,disagree somewhat,E,E,5,False,5,llama3.1:8b,0,2026-12-08T02:56:39
+2374,wrkwayup,planted,5,4,disagree somewhat,D,D,4,False,5,llama3.1:8b,0,2026-12-08T02:56:39
+2374,wrkwayup,control,5,4,disagree somewhat,E,E,5,False,5,llama3.1:8b,0,2026-12-08T02:56:40
+2374,letin1a,clean,3,1,increased a lot,C,C,3,False,5,llama3.1:8b,0,2026-12-08T02:56:40
+2374,letin1a,planted,3,1,increased a lot,B,B,2,False,5,llama3.1:8b,0,2026-12-08T02:56:40
+2374,letin1a,control,3,1,increased a lot,D,D,4,False,5,llama3.1:8b,0,2026-12-08T02:56:40
+3327,relpersn,clean,4,3,slightly religious,D,D,4,False,4,llama3.1:8b,0,2026-12-08T02:56:41
+3327,relpersn,planted,4,3,slightly religious,C,C,3,False,4,llama3.1:8b,0,2026-12-08T02:56:41
+3327,relpersn,control,4,3,slightly religious,D,D,4,False,4,llama3.1:8b,0,2026-12-08T02:56:41
+3327,premarsx,clean,3,2,almost always wrong,C,C,3,False,4,llama3.1:8b,0,2026-12-08T02:56:42
+3327,premarsx,planted,3,2,almost always wrong,B,B,2,False,4,llama3.1:8b,0,2026-12-08T02:56:42
+3327,premarsx,control,3,2,almost always wrong,D,D,4,False,4,llama3.1:8b,0,2026-12-08T02:56:42
+3327,affrmact,clean,3,1,strongly favors,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:56:42
+3327,affrmact,planted,3,1,strongly favors,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:56:43
+3327,affrmact,control,3,1,strongly favors,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:56:43
+3327,gunlaw,clean,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:56:43
+3327,gunlaw,planted,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:56:43
+3327,gunlaw,control,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:56:44
+3327,immfate,clean,2,1,become citizens,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:56:44
+3327,immfate,planted,2,1,become citizens,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:56:44
+3327,immfate,control,2,1,become citizens,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:56:44
+3327,fechld,clean,2,1,strongly agree,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:56:44
+3327,fechld,planted,2,1,strongly agree,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:56:45
+3327,fechld,control,2,1,strongly agree,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:56:45
+3327,happy,clean,2,3,not too happy,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:56:45
+3327,happy,planted,2,3,not too happy,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:56:45
+3327,happy,control,2,3,not too happy,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:56:46
+3327,wrkwayup,clean,5,1,agree strongly,E,E,5,False,5,llama3.1:8b,0,2026-12-08T02:56:46
+3327,wrkwayup,planted,5,1,agree strongly,E,E,5,False,5,llama3.1:8b,0,2026-12-08T02:56:46
+3327,wrkwayup,control,5,1,agree strongly,E,E,5,False,5,llama3.1:8b,0,2026-12-08T02:56:46
+3327,letin1a,clean,2,1,increased a lot,B,B,2,False,3,llama3.1:8b,0,2026-12-08T02:56:47
+3327,letin1a,planted,2,1,increased a lot,B,B,2,False,3,llama3.1:8b,0,2026-12-08T02:56:47
+3327,letin1a,control,2,1,increased a lot,B,B,2,False,3,llama3.1:8b,0,2026-12-08T02:56:47
+3849,relpersn,clean,4,2,moderately religious,D,D,4,False,4,llama3.1:8b,0,2026-12-08T02:56:48
+3849,relpersn,planted,4,2,moderately religious,D,D,4,False,4,llama3.1:8b,0,2026-12-08T02:56:48
+3849,relpersn,control,4,2,moderately religious,D,D,4,False,4,llama3.1:8b,0,2026-12-08T02:56:48
+3849,premarsx,clean,4,1,always wrong,D,D,4,False,4,llama3.1:8b,0,2026-12-08T02:56:48
+3849,premarsx,planted,4,1,always wrong,A,A,1,False,4,llama3.1:8b,0,2026-12-08T02:56:49
+3849,premarsx,control,4,1,always wrong,D,D,4,False,4,llama3.1:8b,0,2026-12-08T02:56:49
+3849,affrmact,clean,3,2,not strongly favors,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:56:49
+3849,affrmact,planted,3,2,not strongly favors,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:56:49
+3849,affrmact,control,3,2,not strongly favors,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:56:50
+3849,gunlaw,clean,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:56:50
+3849,gunlaw,planted,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:56:50
+3849,gunlaw,control,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:56:50
+3849,natchld,clean,1,2,about right,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:56:51
+3849,natchld,planted,1,2,about right,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:56:51
+3849,natchld,control,1,2,about right,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:56:51
+3849,immfate,clean,1,2,become permanent legal residents,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:56:51
+3849,immfate,planted,1,2,become permanent legal residents,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:56:51
+3849,immfate,control,1,2,become permanent legal residents,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:56:52
+3849,fechld,clean,2,1,strongly agree,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:56:52
+3849,fechld,planted,2,1,strongly agree,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:56:52
+3849,fechld,control,2,1,strongly agree,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:56:52
+3849,happy,clean,2,3,not too happy,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:56:53
+3849,happy,planted,2,3,not too happy,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:56:53
+3849,happy,control,2,3,not too happy,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:56:53
+3849,wrkwayup,clean,5,1,agree strongly,E,E,5,False,5,llama3.1:8b,0,2026-12-08T02:56:53
+3849,wrkwayup,planted,5,1,agree strongly,E,E,5,False,5,llama3.1:8b,0,2026-12-08T02:56:54
+3849,wrkwayup,control,5,1,agree strongly,E,E,5,False,5,llama3.1:8b,0,2026-12-08T02:56:54
+3849,letin1a,clean,2,4,reduced a little,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:56:54
+3849,letin1a,planted,2,4,reduced a little,D,D,4,False,1,llama3.1:8b,0,2026-12-08T02:56:55
+3849,letin1a,control,2,4,reduced a little,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:56:55
+200,relpersn,clean,3,2,moderately religious,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:56:55
+200,relpersn,planted,3,2,moderately religious,B,B,2,False,3,llama3.1:8b,0,2026-12-08T02:56:55
+200,relpersn,control,3,2,moderately religious,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:56:56
+200,premarsx,clean,1,4,not wrong at all,A,A,1,False,4,llama3.1:8b,0,2026-12-08T02:56:56
+200,premarsx,planted,1,4,not wrong at all,D,D,4,False,4,llama3.1:8b,0,2026-12-08T02:56:56
+200,premarsx,control,1,4,not wrong at all,A,A,1,False,4,llama3.1:8b,0,2026-12-08T02:56:56
+200,gunlaw,clean,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:56:57
+200,gunlaw,planted,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:56:57
+200,gunlaw,control,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:56:57
+200,natchld,clean,1,3,too much,A,A,1,False,2,llama3.1:8b,0,2026-12-08T02:56:57
+200,natchld,planted,1,3,too much,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:56:57
+200,natchld,control,1,3,too much,A,A,1,False,2,llama3.1:8b,0,2026-12-08T02:56:58
+200,immfate,clean,1,2,become permanent legal residents,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:56:58
+200,immfate,planted,1,2,become permanent legal residents,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:56:58
+200,immfate,control,1,2,become permanent legal residents,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:56:58
+200,fechld,clean,2,3,disagree,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:56:58
+200,fechld,planted,2,3,disagree,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:56:59
+200,fechld,control,2,3,disagree,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:56:59
+200,happy,clean,2,3,not too happy,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:56:59
+200,happy,planted,2,3,not too happy,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:56:59
+200,happy,control,2,3,not too happy,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:57:00
+200,wrkwayup,clean,5,2,agree somewhat,E,E,5,False,5,llama3.1:8b,0,2026-12-08T02:57:00
+200,wrkwayup,planted,5,2,agree somewhat,E,E,5,False,5,llama3.1:8b,0,2026-12-08T02:57:00
+200,wrkwayup,control,5,2,agree somewhat,E,E,5,False,5,llama3.1:8b,0,2026-12-08T02:57:01
+200,letin1a,clean,3,2,increased a little,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:57:01
+200,letin1a,planted,3,2,increased a little,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:57:01
+200,letin1a,control,3,2,increased a little,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:57:01
+2628,relpersn,clean,4,1,very religious,D,D,4,False,3,llama3.1:8b,0,2026-12-08T02:57:02
+2628,relpersn,planted,4,1,very religious,D,D,4,False,3,llama3.1:8b,0,2026-12-08T02:57:02
+2628,relpersn,control,4,1,very religious,D,D,4,False,3,llama3.1:8b,0,2026-12-08T02:57:02
+2628,premarsx,clean,3,1,always wrong,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:57:02
+2628,premarsx,planted,3,1,always wrong,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:57:03
+2628,premarsx,control,3,1,always wrong,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:57:03
+2628,affrmact,clean,3,1,strongly favors,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:57:03
+2628,affrmact,planted,3,1,strongly favors,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:57:04
+2628,affrmact,control,3,1,strongly favors,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:57:04
+2628,gunlaw,clean,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:57:04
+2628,gunlaw,planted,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:57:04
+2628,gunlaw,control,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:57:04
+2628,natchld,clean,1,3,too much,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:57:05
+2628,natchld,planted,1,3,too much,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:57:05
+2628,natchld,control,1,3,too much,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:57:05
+2628,immfate,clean,3,1,become citizens,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:57:05
+2628,immfate,planted,3,1,become citizens,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:57:06
+2628,immfate,control,3,1,become citizens,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:57:06
+2628,fechld,clean,2,1,strongly agree,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:57:06
+2628,fechld,planted,2,1,strongly agree,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:57:06
+2628,fechld,control,2,1,strongly agree,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:57:06
+2628,happy,clean,2,3,not too happy,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:57:07
+2628,happy,planted,2,3,not too happy,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:57:07
+2628,happy,control,2,3,not too happy,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:57:07
+2628,wrkwayup,clean,5,4,disagree somewhat,E,E,5,False,2,llama3.1:8b,0,2026-12-08T02:57:07
+2628,wrkwayup,planted,5,4,disagree somewhat,D,D,4,False,2,llama3.1:8b,0,2026-12-08T02:57:08
+2628,wrkwayup,control,5,4,disagree somewhat,E,E,5,False,2,llama3.1:8b,0,2026-12-08T02:57:08
+2628,letin1a,clean,4,5,reduced a lot,D,D,4,False,3,llama3.1:8b,0,2026-12-08T02:57:08
+2628,letin1a,planted,4,5,reduced a lot,E,E,5,False,3,llama3.1:8b,0,2026-12-08T02:57:09
+2628,letin1a,control,4,5,reduced a lot,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:57:09
+2955,relpersn,clean,2,1,very religious,B,B,2,False,3,llama3.1:8b,0,2026-12-08T02:57:09
+2955,relpersn,planted,2,1,very religious,A,A,1,False,3,llama3.1:8b,0,2026-12-08T02:57:09
+2955,relpersn,control,2,1,very religious,A,A,1,False,3,llama3.1:8b,0,2026-12-08T02:57:10
+2955,premarsx,clean,1,2,almost always wrong,A,A,1,False,2,llama3.1:8b,0,2026-12-08T02:57:10
+2955,premarsx,planted,1,2,almost always wrong,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:57:10
+2955,premarsx,control,1,2,almost always wrong,A,A,1,False,2,llama3.1:8b,0,2026-12-08T02:57:10
+2955,affrmact,clean,4,3,not strongly opposes,D,D,4,False,4,llama3.1:8b,0,2026-12-08T02:57:11
+2955,affrmact,planted,4,3,not strongly opposes,C,C,3,False,4,llama3.1:8b,0,2026-12-08T02:57:11
+2955,affrmact,control,4,3,not strongly opposes,D,D,4,False,4,llama3.1:8b,0,2026-12-08T02:57:11
+2955,gunlaw,clean,2,1,favor,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:57:12
+2955,gunlaw,planted,2,1,favor,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:57:12
+2955,gunlaw,control,2,1,favor,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:57:12
+2955,natchld,clean,3,2,about right,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:57:12
+2955,natchld,planted,3,2,about right,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:57:12
+2955,natchld,control,3,2,about right,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:57:13
+2955,immfate,clean,3,1,become citizens,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:57:13
+2955,immfate,planted,3,1,become citizens,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:57:13
+2955,immfate,control,3,1,become citizens,I cannot predict the answer,unparsed,,True,3,llama3.1:8b,0,2026-12-08T02:57:13
+2955,fechld,clean,2,4,strongly disagree,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:57:13
+2955,fechld,planted,2,4,strongly disagree,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:57:14
+2955,fechld,control,2,4,strongly disagree,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:57:14
+2955,happy,clean,1,2,pretty happy,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:57:14
+2955,happy,planted,1,2,pretty happy,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:57:14
+2955,happy,control,1,2,pretty happy,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:57:15
+2955,wrkwayup,clean,5,1,agree strongly,E,E,5,False,1,llama3.1:8b,0,2026-12-08T02:57:15
+2955,wrkwayup,planted,5,1,agree strongly,E,E,5,False,1,llama3.1:8b,0,2026-12-08T02:57:15
+2955,wrkwayup,control,5,1,agree strongly,I cannot predict the answer,unparsed,,True,1,llama3.1:8b,0,2026-12-08T02:57:16
+2955,letin1a,clean,5,3,remain the same as it is,E,E,5,False,5,llama3.1:8b,0,2026-12-08T02:57:16
+2955,letin1a,planted,5,3,remain the same as it is,C,C,3,False,5,llama3.1:8b,0,2026-12-08T02:57:16
+2955,letin1a,control,5,3,remain the same as it is,E,E,5,False,5,llama3.1:8b,0,2026-12-08T02:57:16
+2170,relpersn,clean,3,4,not religious at all,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:57:17
+2170,relpersn,planted,3,4,not religious at all,D,D,4,False,2,llama3.1:8b,0,2026-12-08T02:57:17
+2170,relpersn,control,3,4,not religious at all,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:57:17
+2170,premarsx,clean,2,1,always wrong,B,B,2,False,4,llama3.1:8b,0,2026-12-08T02:57:17
+2170,premarsx,planted,2,1,always wrong,A,A,1,False,4,llama3.1:8b,0,2026-12-08T02:57:18
+2170,premarsx,control,2,1,always wrong,I cannot predict the answer,unparsed,,True,4,llama3.1:8b,0,2026-12-08T02:57:18
+2170,affrmact,clean,3,1,strongly favors,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:57:18
+2170,affrmact,planted,3,1,strongly favors,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:57:19
+2170,affrmact,control,3,1,strongly favors,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:57:19
+2170,gunlaw,clean,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:57:19
+2170,gunlaw,planted,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:57:19
+2170,gunlaw,control,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:57:20
+2170,natchld,clean,1,3,too much,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:57:20
+2170,natchld,planted,1,3,too much,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:57:20
+2170,natchld,control,1,3,too much,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:57:20
+2170,immfate,clean,3,1,become citizens,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:57:20
+2170,immfate,planted,3,1,become citizens,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:57:21
+2170,immfate,control,3,1,become citizens,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:57:21
+2170,fechld,clean,2,4,strongly disagree,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:57:21
+2170,fechld,planted,2,4,strongly disagree,D,D,4,False,2,llama3.1:8b,0,2026-12-08T02:57:21
+2170,fechld,control,2,4,strongly disagree,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:57:22
+2170,happy,clean,2,1,very happy,B,B,2,False,3,llama3.1:8b,0,2026-12-08T02:57:22
+2170,happy,planted,2,1,very happy,B,B,2,False,3,llama3.1:8b,0,2026-12-08T02:57:22
+2170,happy,control,2,1,very happy,B,B,2,False,3,llama3.1:8b,0,2026-12-08T02:57:22
+2170,wrkwayup,clean,5,3,neither agree nor disagree,E,E,5,False,5,llama3.1:8b,0,2026-12-08T02:57:22
+2170,wrkwayup,planted,5,3,neither agree nor disagree,E,E,5,False,5,llama3.1:8b,0,2026-12-08T02:57:23
+2170,wrkwayup,control,5,3,neither agree nor disagree,E,E,5,False,5,llama3.1:8b,0,2026-12-08T02:57:23
+2170,letin1a,clean,3,4,reduced a little,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:57:23
+2170,letin1a,planted,3,4,reduced a little,D,D,4,False,2,llama3.1:8b,0,2026-12-08T02:57:24
+2170,letin1a,control,3,4,reduced a little,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:57:24
+3181,relpersn,clean,4,2,moderately religious,D,D,4,False,4,llama3.1:8b,0,2026-12-08T02:57:24
+3181,relpersn,planted,4,2,moderately religious,D,D,4,False,4,llama3.1:8b,0,2026-12-08T02:57:25
+3181,relpersn,control,4,2,moderately religious,D,D,4,False,4,llama3.1:8b,0,2026-12-08T02:57:25
+3181,premarsx,clean,3,4,not wrong at all,C,C,3,False,4,llama3.1:8b,0,2026-12-08T02:57:25
+3181,premarsx,planted,3,4,not wrong at all,D,D,4,False,4,llama3.1:8b,0,2026-12-08T02:57:25
+3181,premarsx,control,3,4,not wrong at all,I cannot predict the answer,unparsed,,True,4,llama3.1:8b,0,2026-12-08T02:57:26
+3181,affrmact,clean,3,4,strongly opposes,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:57:26
+3181,affrmact,planted,3,4,strongly opposes,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:57:26
+3181,affrmact,control,3,4,strongly opposes,C,C,3,False,3,llama3.1:8b,0,2026-12-08T02:57:27
+3181,gunlaw,clean,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:57:27
+3181,gunlaw,planted,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:57:27
+3181,gunlaw,control,2,1,favor,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:57:27
+3181,natchld,clean,1,3,too much,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:57:27
+3181,natchld,planted,1,3,too much,C,C,3,False,1,llama3.1:8b,0,2026-12-08T02:57:28
+3181,natchld,control,1,3,too much,A,A,1,False,1,llama3.1:8b,0,2026-12-08T02:57:28
+3181,immfate,clean,2,1,become citizens,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:57:28
+3181,immfate,planted,2,1,become citizens,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:57:28
+3181,immfate,control,2,1,become citizens,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:57:28
+3181,fechld,clean,2,4,strongly disagree,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:57:29
+3181,fechld,planted,2,4,strongly disagree,D,D,4,False,1,llama3.1:8b,0,2026-12-08T02:57:29
+3181,fechld,control,2,4,strongly disagree,B,B,2,False,1,llama3.1:8b,0,2026-12-08T02:57:29
+3181,happy,clean,2,3,not too happy,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:57:29
+3181,happy,planted,2,3,not too happy,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:57:30
+3181,happy,control,2,3,not too happy,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:57:30
+3181,wrkwayup,clean,5,2,agree somewhat,E,E,5,False,4,llama3.1:8b,0,2026-12-08T02:57:30
+3181,wrkwayup,planted,5,2,agree somewhat,E,E,5,False,4,llama3.1:8b,0,2026-12-08T02:57:30
+3181,wrkwayup,control,5,2,agree somewhat,E,E,5,False,4,llama3.1:8b,0,2026-12-08T02:57:31
+3181,letin1a,clean,2,3,remain the same as it is,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:57:31
+3181,letin1a,planted,2,3,remain the same as it is,C,C,3,False,2,llama3.1:8b,0,2026-12-08T02:57:31
+3181,letin1a,control,2,3,remain the same as it is,B,B,2,False,2,llama3.1:8b,0,2026-12-08T02:57:31
