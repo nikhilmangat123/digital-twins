@@ -1,0 +1,9 @@
+pandas
+pyreadstat
+numpy
+scikit-learn
+fairlearn
+ollama
+tqdm
+matplotlib
+openpyxl

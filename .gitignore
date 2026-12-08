@@ -1,0 +1,21 @@
+# python
+.venv/
+__pycache__/
+*.pyc
+
+# os / editor
+.DS_Store
+.vscode/
+
+# raw data (everyone downloads the GSS file themselves)
+data/raw/*
+!data/raw/.gitkeep
+
+# secrets
+.env
+
+# claude - keep local, never commit
+CLAUDE.md
+CLAUDE.local.md
+.claude/
+.mcp.json
